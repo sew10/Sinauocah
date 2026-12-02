@@ -1,0 +1,1792 @@
+[
+  {
+    "id": "embs4429-paket-1",
+    "judulPaket": "EMBS4429 Pemasaran Jasa — Paket 1 (Soal 1–25)",
+    "topik": "Pemasaran Jasa",
+    "soal": [
+      {
+        "id": "q1",
+        "nomor": 1,
+        "pertanyaan": "Pada konteks pemasaran tradisional, jasa didefinisikan sebagai sesuatu yang …",
+        "pilihan": {
+          "A": "memiliki bentuk fisik dan dapat disimpan",
+          "B": "tidak berwujud, sedangkan produk bersifat berwujud",
+          "C": "dapat dimiliki secara fisik oleh konsumen",
+          "D": "selalu berbentuk barang yang dapat dilihat"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q2",
+        "nomor": 2,
+        "pertanyaan": "Ketika hotel mengalami penurunan tingkat hunian pada hari-hari tertentu. Manajemen hotel kemudian melakukan penawaran harga khusus pada periode tersebut untuk meningkatkan pemanfaatan kamar. Kondisi tersebut menunjukkan karakteristik jasa ....",
+        "pilihan": {
+          "A": "perishability",
+          "B": "variability",
+          "C": "intangibility",
+          "D": "inseparability"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q3",
+        "nomor": 3,
+        "pertanyaan": "Kombinasi antara reformasi sektor jasa dan digitalisasi dapat menciptakan peluang baru sekaligus meningkatkan kapasitas masyarakat. Contoh penerapannya adalah ....",
+        "pilihan": {
+          "A": "pembelajaran jarak jauh dan telemedis dengan dukungan tenaga lokal yang terlatih",
+          "B": "pembangunan pusat perbelanjaan dan perluasan jaringan pertokoan",
+          "C": "peningkatan jumlah kendaraan dan pembangunan kawasan industri",
+          "D": "pengembangan hotel dan penambahan destinasi wisata baru"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q4",
+        "nomor": 4,
+        "pertanyaan": "Sebuah perusahaan jasa menggunakan chatbot pada situs dan aplikasi untuk membantu pelanggan memperoleh informasi mengenai produk, melakukan pemesanan, serta mendapatkan respons secara cepat. Pemanfaatan chatbot tersebut menunjukkan peran teknologi dalam ....",
+        "pilihan": {
+          "A": "meningkatkan kemudahan interaksi dengan pelanggan",
+          "B": "memperluas bangunan kantor perusahaan",
+          "C": "mengurangi jumlah tenaga administrasi",
+          "D": "meningkatkan kapasitas penyimpanan barang"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q5",
+        "nomor": 5,
+        "pertanyaan": "Go-Jek menawarkan pilihan motor listrik dan mobil listrik pada layanan transportasinya. Hal yang dilakukan Go-Jek tersebut merupakan bentuk penciptaan nilai melalui ...",
+        "pilihan": {
+          "A": "inovasi layanan yang mendukung keberlanjutan",
+          "B": "peningkatan kapasitas produksi kendaraan",
+          "C": "perluasan pasar tanpa memperhatikan lingkungan",
+          "D": "pengurangan penggunaan teknologi dalam layanan"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q6",
+        "nomor": 6,
+        "pertanyaan": "Seorang pelanggan menggunakan kode QR pada ponsel untuk mengakses informasi suatu merek, kemudian memperoleh penawaran khusus melalui saluran digital perusahaan. Aktivitas tersebut menunjukkan kemampuan konsumen baru dalam ....",
+        "pilihan": {
+          "A": "menggunakan media online untuk memperoleh informasi pembelian",
+          "B": "berinteraksi secara aktif dengan perusahaan melalui sarana digital",
+          "C": "memanfaatkan media sosial untuk berbagi pendapat dan loyalitas",
+          "D": "menggunakan konektivitas seluler untuk mendukung kegiatan sehari-hari"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q7",
+        "nomor": 7,
+        "pertanyaan": "Dalam konsep value co-creation: value co-production menunjukkan bahwa konsumen ....",
+        "pilihan": {
+          "A": "menjadi bagian dalam proses menghasilkan produk atau layanan",
+          "B": "menerima layanan berdasarkan standar yang ditetapkan perusahaan",
+          "C": "memberikan penilaian terhadap harga produk yang ditawarkan",
+          "D": "memperoleh informasi produk melalui media komunikasi perusahaan"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q8",
+        "nomor": 8,
+        "pertanyaan": "Sebuah perusahaan jasa meminta pelanggan memberikan masukan mengenai fitur aplikasi, pilihan layanan, desain tampilan serta fasilitas yang diharapkan sebelum perusahaan meluncurkan layanan baru. Dalam konsep customer participation sebagai designer, peran konsumen dalam kondisi tersebut adalah ....",
+        "pilihan": {
+          "A": "menggunakan layanan secara mandiri untuk mempercepat proses produksi",
+          "B": "memberikan masukan dan gagasan yang digunakan perusahaan dalam merancang layanan",
+          "C": "melakukan seluruh aktivitas produksi jasa menggantikan karyawan perusahaan",
+          "D": "mengevaluasi kepuasan setelah layanan selesai diberikan tanpa terlibat dalam perancangan"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q9",
+        "nomor": 9,
+        "pertanyaan": "Pada tahap pra-pembelian, konsumen mulai menyadari adanya kebutuhan ketika ....",
+        "pilihan": {
+          "A": "konsumen telah selesai menggunakan jasa dan mengevaluasi kepuasannya",
+          "B": "konsumen menemukan adanya perbedaan antara kondisi yang diinginkan dan kondisi yang sebenarnya terjadi",
+          "C": "konsumen telah membandingkan seluruh alternatif jasa yang tersedia",
+          "D": "konsumen telah menentukan pilihan dan melakukan transaksi pembelian"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q10",
+        "nomor": 10,
+        "pertanyaan": "Penyampaian jasa dalam kegiatan pemasaran dapat dijelaskan sebagai ...",
+        "pilihan": {
+          "A": "kegiatan perusahaan dalam mempromosikan jasa kepada konsumen",
+          "B": "periode waktu selama konsumen berinteraksi secara langsung dengan penyedia jasa",
+          "C": "tindakan perusahaan dalam menentukan harga dan kualitas jasa",
+          "D": "proses perusahaan dalam menghasilkan dan menyimpan jasa"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q11",
+        "nomor": 11,
+        "pertanyaan": "Segmentasi merupakan salah satu kegiatan penting dalam pemasaran karena membantu perusahaan memahami kelompok konsumen yang akan dilayani. Pengertian segmentasi pasar yang tepat adalah …",
+        "pilihan": {
+          "A": "proses mengelompokkan konsumen ke dalam subkelompok berdasarkan karakteristik atau perilaku tertentu yang dapat menjadi target pasar untuk memenuhi kebutuhan, keinginan dan harapan mereka",
+          "B": "proses memilih satu kelompok konsumen yang dianggap paling menguntungkan untuk menjadi sasaran utama perusahaan",
+          "C": "proses menentukan produk yang akan ditawarkan perusahaan kepada seluruh konsumen tanpa membedakan karakteristik dan perilakunya",
+          "D": "proses menyusun strategi promosi berdasarkan jenis media yang paling banyak digunakan oleh konsumen"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q12",
+        "nomor": 12,
+        "pertanyaan": "Sebuah perusahaan jasa perjalanan membagi konsumennya berdasarkan kebutuhan dan preferensi, seperti wisatawan keluarga, pelajar dan pekerja. Berdasarkan hasil pengelompokan tersebut, perusahaan menyesuaikan paket perjalanan yang ditawarkan kepada masing-masing kelompok. Manfaat segmentasi yang ditunjukkan oleh perusahaan tersebut adalah …",
+        "pilihan": {
+          "A": "meningkatkan kepuasan pelanggan melalui pemberian pengalaman yang lebih personal",
+          "B": "meningkatkan efisiensi sumber daya dengan mengurangi penggunaan tenaga kerja",
+          "C": "menyesuaikan penawaran jasa dengan kebutuhan dan preferensi setiap kelompok pelanggan",
+          "D": "memperluas target pasar dengan menawarkan layanan yang sama kepada seluruh pelanggan"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q13",
+        "nomor": 13,
+        "pertanyaan": "Sebuah maskapai penerbangan menonjolkan layanan berbiaya rendah melalui pesan yang mudah diingat pelanggan. Strategi tersebut sesuai dengan pendekatan pesaing menurut Kotler dan Keller (2020), yaitu ....",
+        "pilihan": {
+          "A": "merebut ruang pasar yang belum dikuasai",
+          "B": "mengubah persepsi terhadap merek pesaing",
+          "C": "memperkuat posisi sendiri dalam pikiran konsumen",
+          "D": "memperluas jaringan pelayanan ke pasar internasional"
+        },
+        "kunci": "C",
+        "pembahasan": ""
+      },
+      {
+        "id": "q14",
+        "nomor": 14,
+        "pertanyaan": "Sebuah hotel ingin meningkatkan jumlah pelanggan yang melakukan repeat buying. Manajemen kemudian berfokus pada peningkatan kualitas pelayanan, seperti mempercepat proses check-in, menyediakan respons yang cepat terhadap permintaan tamu dan memberikan pelayanan yang konsisten selama pelanggan menginap. Berdasarkan dimensi diferensiasi, strategi yang diterapkan hotel tersebut merupakan …",
+        "pilihan": {
+          "A": "diferensiasi personel",
+          "B": "diferensiasi citra",
+          "C": "diferensiasi merek",
+          "D": "diferensiasi pelayanan"
+        },
+        "kunci": "D",
+        "pembahasan": ""
+      },
+      {
+        "id": "q15",
+        "nomor": 15,
+        "pertanyaan": "Hotel yang memposisikan dirinya sebagai “hotel keluarga dengan pelayanan ramah dan fasilitas lengkap untuk anak-anak.” Posisi tersebut membantu calon pelanggan mengetahui gambaran pengalaman yang akan mereka dapatkan sebelum menginap. Fungsi positioning yang ditunjukkan dalam kasus tersebut adalah ….",
+        "pilihan": {
+          "A": "menentukan kelompok pelanggan yang menjadi target utama",
+          "B": "menentukan pengalaman pelanggan yang diharapkan",
+          "C": "membedakan harga hotel dari pesaing",
+          "D": "menambah jumlah fasilitas hotel"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q16",
+        "nomor": 16,
+        "pertanyaan": "Jasa pendukung (supplementary services) dalam suatu penawaran jasa memiliki peran utama untuk ....",
+        "pilihan": {
+          "A": "menggantikan fungsi jasa inti agar konsumen memperoleh manfaat utama",
+          "B": "meningkatkan perceived value jasa inti, memudahkan penggunaannya dan menciptakan pengalaman konsumen",
+          "C": "menetapkan harga jasa berdasarkan biaya operasional tanpa mempertimbangkan nilai yang dirasakan konsumen",
+          "D": "mengurangi kebutuhan konsumen terhadap produk inti melalui pemberian layanan tambahan"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q17",
+        "nomor": 17,
+        "pertanyaan": "Waralaba dalam saluran distribusi jasa merupakan bentuk kerja sama ketika ....",
+        "pilihan": {
+          "A": "perusahaan menyerahkan seluruh kepemilikan bisnis kepada konsumen",
+          "B": "pemilik merek memberikan hak kepada pihak lain untuk menjalankan bisnis dengan menggunakan merek dan sistem yang telah ditetapkan",
+          "C": "perantara hanya bertugas menjual produk tanpa mengikuti standar dari pemilik jasa",
+          "D": "konsumen memperoleh hak untuk menentukan seluruh kebijakan operasional perusahaan"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q18",
+        "nomor": 18,
+        "pertanyaan": "Seorang calon penumpang memilih maskapai berdasarkan konsistensi jadwal keberangkatan dan kedatangan sesuai dengan yang ditetapkan. Faktor yang mempengaruhi pilihan tersebut adalah ....",
+        "pilihan": {
+          "A": "kebersihan kabin",
+          "B": "kenyamanan tempat duduk",
+          "C": "ketepatan waktu",
+          "D": "kualitas makanan dan minuman"
+        },
+        "kunci": "C",
+        "pembahasan": ""
+      },
+      {
+        "id": "q19",
+        "nomor": 19,
+        "pertanyaan": "Pada pengembangan program periklanan jasa, mission berkaitan dengan ....",
+        "pilihan": {
+          "A": "penentuan anggaran periklanan",
+          "B": "pemilihan media penyampaian iklan",
+          "C": "penetapan sasaran dan tujuan penjualan",
+          "D": "pengukuran hasil kegiatan periklanan"
+        },
+        "kunci": "C",
+        "pembahasan": ""
+      },
+      {
+        "id": "q20",
+        "nomor": 20,
+        "pertanyaan": "Dalam penyusunan service blueprint, setelah proses yang akan dibuat blueprint-nya diidentifikasi, langkah berikutnya adalah ....",
+        "pilihan": {
+          "A": "memetakan proses dari sudut pandang konsumen",
+          "B": "mengidentifikasi konsumen atau segmen konsumen",
+          "C": "memetakan kontak tindakan karyawan dan penggunaan teknologi",
+          "D": "menambahkan fasilitas pelayanan pada setiap langkah kegiatan konsumen"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q21",
+        "nomor": 21,
+        "pertanyaan": "Sebuah hotel memiliki banyak kamar yang tersedia, sementara jumlah tamu yang menginap berada pada tingkat yang rendah. Kondisi tersebut menggambarkan ....",
+        "pilihan": {
+          "A": "excess demand",
+          "B": "excess capacity",
+          "C": "demand exceeds optimum capacity",
+          "D": "balanced at the level of optimal capacity"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q22",
+        "nomor": 22,
+        "pertanyaan": "Sebuah restoran mencatat jumlah kunjungan pelanggan berdasarkan data per jam, harian, mingguan, dan tahunan. Setelah data tersebut tersusun, manajemen mengamati adanya pola berulang pada periode tertentu sehingga dapat memperkirakan kondisi kunjungan berikutnya. Konsep yang menggambarkan kondisi tersebut adalah ....",
+        "pilihan": {
+          "A": "the charting of demand patterns",
+          "B": "predictable cycles",
+          "C": "random demand fluctuation",
+          "D": "demand patterns by market segments"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q23",
+        "nomor": 23,
+        "pertanyaan": "Sebuah restoran menghadapi lonjakan pelanggan pada periode tertentu. Manajemen menyediakan pemesanan tempat terlebih dahulu agar kedatangan pelanggan dapat diatur pada waktu yang telah disepakati. Strategi pengelolaan permintaan tersebut disebut ....",
+        "pilihan": {
+          "A": "Increase demand",
+          "B": "Reduce demand",
+          "C": "Inventory demand by reservation system",
+          "D": "Inventory demand by formalized wait and queuing system"
+        },
+        "kunci": "C",
+        "pembahasan": ""
+      },
+      {
+        "id": "q24",
+        "nomor": 24,
+        "pertanyaan": "Sebuah rumah sakit mengalami lonjakan kunjungan pasien pada periode tertentu sehingga kapasitas pelayanan menjadi terbatas. Manajemen kemudian meminta customer service memberikan informasi mengenai kondisi tersebut, memperkirakan waktu tunggu bagi pasien, menyarankan pasien memilih waktu kunjungan yang lebih lengang serta mengarahkan pasien ke layanan daring untuk kebutuhan yang dapat dilakukan melalui website. Langkah tersebut dilakukan tanpa menambah jumlah tenaga medis. Strategi yang diterapkan rumah sakit tersebut dapat dijelaskan sebagai ...",
+        "pilihan": {
+          "A": "menyesuaikan kapasitas pelayanan dengan memindahkan sumber daya ke periode permintaan tinggi agar lebih banyak konsumen dapat dilayani",
+          "B": "mengendalikan permintaan melalui komunikasi dengan memberikan informasi mengenai keterbatasan kapasitas dan mengarahkan konsumen ke waktu atau saluran layanan alternatif",
+          "C": "meningkatkan kapasitas pelayanan dengan memanfaatkan teknologi digital sehingga seluruh permintaan konsumen pada periode sibuk dapat tetap dilayani",
+          "D": "mempertahankan permintaan pada periode sibuk dengan memberikan informasi mengenai kondisi pelayanan tanpa mengarahkan konsumen untuk mengubah waktu atau cara memperoleh layanan"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q25",
+        "nomor": 25,
+        "pertanyaan": "Sebuah bank menggunakan mesin yang mengeluarkan nomor urut setelah nasabah menekan tombol pada mesin. Nasabah kemudian menunggu sambil melihat nomor yang dipanggil pada layar hingga memperoleh layanan. Sistem antrean yang diterapkan bank tersebut adalah ....",
+        "pilihan": {
+          "A": "multiple queue",
+          "B": "single queue",
+          "C": "take a number",
+          "D": "express service"
+        },
+        "kunci": "C",
+        "pembahasan": ""
+      }
+    ]
+  },
+  {
+    "id": "embs4429-paket-2",
+    "judulPaket": "EMBS4429 Pemasaran Jasa — Paket 2 (Soal 26–50)",
+    "topik": "Pemasaran Jasa",
+    "soal": [
+      {
+        "id": "q26",
+        "nomor": 26,
+        "pertanyaan": "Dalam pengelolaan SDM pada perusahaan jasa, fungsi pemberdayaan (empowerment) terutama bertujuan untuk ....",
+        "pilihan": {
+          "A": "memberikan kewenangan kepada karyawan agar dapat mengambil keputusan dalam batas tanggung jawabnya saat melayani konsumen",
+          "B": "memusatkan seluruh pengambilan keputusan pada manajemen agar pelayanan berjalan sesuai prosedur",
+          "C": "mengurangi tanggung jawab karyawan dengan menyerahkan penyelesaian masalah kepada atasan",
+          "D": "memberikan kebebasan kepada karyawan untuk mengabaikan prosedur perusahaan demi memenuhi keinginan konsumen"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q27",
+        "nomor": 27,
+        "pertanyaan": "Perkembangan teknologi pada era Revolusi Industri 4.0 telah menyebabkan perubahan pada perilaku konsumen, khususnya dalam menggunakan layanan. Perubahan perilaku konsumen tersebut ditunjukkan oleh ...",
+        "pilihan": {
+          "A": "konsumen semakin bergantung pada interaksi langsung dengan penyedia jasa",
+          "B": "konsumen semakin mobile, personal dan interaktif dalam memanfaatkan layanan digital",
+          "C": "konsumen semakin mengurangi penggunaan aplikasi pada perangkat digital",
+          "D": "konsumen lebih memilih layanan yang membutuhkan waktu lama untuk digunakan"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q28",
+        "nomor": 28,
+        "pertanyaan": "Salah satu program dalam implementasi konsep internal marketing yang ditujukan untuk karyawan guna memberikan pengetahuan mengenai strategi kerja, sikap, kemampuan berkomunikasi, serta pemahaman tentang konsumen adalah ....",
+        "pilihan": {
+          "A": "Management Support and Internal Interactive Communication",
+          "B": "Personnel Administration Tools and Human Resources Management",
+          "C": "Developing a Service Culture",
+          "D": "Training"
+        },
+        "kunci": "D",
+        "pembahasan": ""
+      },
+      {
+        "id": "q29",
+        "nomor": 29,
+        "pertanyaan": "Sebuah perusahaan jasa memberikan kesempatan kepada karyawan untuk menentukan cara menghadapi masalah pelanggan dalam lingkup pekerjaannya. Strategi pengelolaan SDM yang diterapkan perusahaan tersebut adalah ....",
+        "pilihan": {
+          "A": "pemberdayaan karyawan",
+          "B": "pelatihan dan pengembangan",
+          "C": "motivasi dan penghargaan",
+          "D": "keterlibatan karyawan"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q30",
+        "nomor": 30,
+        "pertanyaan": "Pada suggestion involvement empowerment, bentuk pemberdayaan karyawan ditunjukkan melalui ....",
+        "pilihan": {
+          "A": "karyawan menyampaikan gagasan untuk perbaikan pekerjaan",
+          "B": "karyawan menentukan kebijakan strategis perusahaan",
+          "C": "karyawan mengelola seluruh kegiatan operasional",
+          "D": "karyawan menetapkan struktur organisasi perusahaan"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q31",
+        "nomor": 31,
+        "pertanyaan": "Konsumen memperoleh berbagai manfaat ketika mempertahankan hubungan dengan perusahaan dalam jangka panjang. Salah satu manfaat tersebut adalah ....",
+        "pilihan": {
+          "A": "memperoleh layanan yang semakin sesuai dengan kebutuhannya",
+          "B": "mendapatkan pilihan produk yang semakin terbatas",
+          "C": "mengalami perubahan harga pada setiap transaksi",
+          "D": "mengikuti seluruh kebijakan perusahaan"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q32",
+        "nomor": 32,
+        "pertanyaan": "Ikatan yang dibangun perusahaan dengan konsumen melalui pemberian insentif finansial, seperti harga lebih murah untuk pembelian dalam jumlah besar atau pembelian pada periode tertentu, disebut ....",
+        "pilihan": {
+          "A": "social bonds",
+          "B": "structural bonds",
+          "C": "financial bonds",
+          "D": "service bonds"
+        },
+        "kunci": "C",
+        "pembahasan": ""
+      },
+      {
+        "id": "q33",
+        "nomor": 33,
+        "pertanyaan": "Ketika konsumen menjadi loyal, perusahaan memperoleh nilai strategik karena ....",
+        "pilihan": {
+          "A": "perusahaan dapat mengurangi seluruh aktivitas pemasaran kepada konsumen",
+          "B": "loyalitas konsumen dapat memperkuat hubungan jangka panjang dan mendukung keunggulan perusahaan dalam persaingan",
+          "C": "perusahaan tidak perlu lagi melakukan inovasi karena konsumen akan tetap menggunakan jasa",
+          "D": "konsumen loyal menjamin perusahaan tidak akan kehilangan konsumen baru"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q34",
+        "nomor": 34,
+        "pertanyaan": "Perusahaan perlu membangun ikatan loyalitas agar first time buyer terdorong menjadi repeat buyer. Salah satu strategi yang dapat diterapkan adalah ....",
+        "pilihan": {
+          "A": "memberikan pengalaman layanan yang memuaskan dan konsisten",
+          "B": "menawarkan produk kepada segmen pasar yang berbeda",
+          "C": "memperluas jaringan distribusi ke wilayah baru",
+          "D": "meningkatkan jumlah variasi produk yang tersedia"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q35",
+        "nomor": 35,
+        "pertanyaan": "Dalam upaya membangun loyalitas pelanggan melalui media sosial dan komunikasi digital, tindakan perusahaan yang paling mencerminkan penerapan strategi tersebut adalah ....",
+        "pilihan": {
+          "A": "menggunakan media sosial terutama sebagai sarana menyampaikan promosi, sedangkan pertanyaan pelanggan ditangani melalui layanan konvensional",
+          "B": "meningkatkan frekuensi unggahan di media sosial tanpa memprioritaskan interaksi dan respons terhadap pelanggan",
+          "C": "membangun engagement yang responsif melalui media sosial serta memanfaatkan chatbot dan layanan pelanggan digital untuk memberikan respons cepat",
+          "D": "memusatkan komunikasi digital pada penyampaian informasi produk agar interaksi langsung dengan pelanggan dapat dikurangi"
+        },
+        "kunci": "C",
+        "pembahasan": ""
+      },
+      {
+        "id": "q36",
+        "nomor": 36,
+        "pertanyaan": "Seorang pelanggan ingin menyampaikan ketidakpuasannya terhadap pelayanan sebuah hotel melalui sarana komunikasi yang disediakan oleh perusahaan. Media yang dapat digunakan pelanggan untuk menyampaikan komplain adalah ....",
+        "pilihan": {
+          "A": "kotak saran",
+          "B": "program penghargaan",
+          "C": "katalog produk",
+          "D": "laporan keuangan"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q37",
+        "nomor": 37,
+        "pertanyaan": "Seorang pelanggan merasa kecewa terhadap pelayanan sebuah perusahaan dan kemudian menyampaikan pengalamannya melalui surat pembaca serta menghubungi lembaga konsumen. Respons pelanggan tersebut termasuk ....",
+        "pilihan": {
+          "A": "spread out through media",
+          "B": "doing nothing",
+          "C": "stop buying",
+          "D": "negative word of mouth"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q38",
+        "nomor": 38,
+        "pertanyaan": "Perusahaan jasa banyak menerima laporan pelanggan melalui saluran digital. Manajemen ingin setiap laporan terdokumentasi, memperoleh prioritas penanganan, serta memberikan informasi perkembangan penyelesaian kepada pelanggan secara otomatis. Pemanfaatan teknologi digital yang paling sesuai dengan kebutuhan tersebut adalah ....",
+        "pilihan": {
+          "A": "penggunaan analitik untuk menemukan pola dan tren laporan",
+          "B": "pemantauan media sosial untuk menangkap percakapan pelanggan",
+          "C": "penggunaan sistem tiket dan pemberitahuan otomatis",
+          "D": "penerapan CRM untuk memantau status layanan secara langsung"
+        },
+        "kunci": "C",
+        "pembahasan": ""
+      },
+      {
+        "id": "q39",
+        "nomor": 39,
+        "pertanyaan": "Sebuah restoran mengalami kesalahan dalam penyajian makanan. Pihak restoran segera mengganti makanan tersebut dan memberikan tambahan makanan sebagai bentuk perhatian kepada pelanggan. Berdasarkan konsep Service Recovery Paradox, dampak yang dapat terjadi adalah ....",
+        "pilihan": {
+          "A": "kepuasan pelanggan meningkat dan berkembang menjadi kesetiaan",
+          "B": "pelanggan mengurangi frekuensi pembelian",
+          "C": "pelanggan mencari penyedia jasa alternatif",
+          "D": "pelanggan menghentikan hubungan dengan perusahaan"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q40",
+        "nomor": 40,
+        "pertanyaan": "Sebuah hotel mengalami kesalahan sistem sehingga kamar yang telah dipesan seorang pelanggan tidak tersedia saat pelanggan tiba. Pihak hotel kemudian memberikan kamar pengganti dengan kompensasi yang sesuai, menjelaskan prosedur penyelesaian masalah secara transparan, serta memastikan petugas melayani pelanggan dengan sopan dan menghargai keluhannya. Tindakan hotel tersebut paling mencerminkan penerapan ....",
+        "pilihan": {
+          "A": "provide appropriate communication",
+          "B": "treat customer fairly",
+          "C": "service customization",
+          "D": "customer empowerment"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q41",
+        "nomor": 41,
+        "pertanyaan": "Pada konteks bauran promosi, experiential marketing paling tepat dipahami sebagai strategi yang ....",
+        "pilihan": {
+          "A": "menyampaikan informasi produk secara persuasif melalui media massa untuk meningkatkan kesadaran merek",
+          "B": "mendorong konsumen melakukan interaksi sensual dan merasakan daya tarik fisik terhadap produk atau merek",
+          "C": "memberikan potongan harga secara langsung untuk mendorong konsumen melakukan pembelian",
+          "D": "membangun hubungan jangka panjang melalui komunikasi personal antara perusahaan dan konsumen"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q42",
+        "nomor": 42,
+        "pertanyaan": "Untuk membangun Digital Customer Experience (DCX), perusahaan menghadapi berbagai tantangan untuk memberikan pengalaman yang sesuai dengan harapan pelanggan. Salah satu tantangan tersebut adalah ....",
+        "pilihan": {
+          "A": "menentukan lokasi kantor perusahaan",
+          "B": "mengatur jumlah tenaga kerja pada setiap divisi",
+          "C": "menjaga konsistensi pengalaman pelanggan pada berbagai platform daring",
+          "D": "menetapkan struktur organisasi sesuai dengan ukuran perusahaan"
+        },
+        "kunci": "C",
+        "pembahasan": ""
+      },
+      {
+        "id": "q43",
+        "nomor": 43,
+        "pertanyaan": "Dalam penerapan model e-SQ pada bisnis online, perbedaan persepsi mengenai kualitas jasa dapat dipengaruhi oleh pengalaman pelanggan saat menggunakan layanan. Dimensi yang berkaitan dengan kemampuan situs dalam memenuhi kebutuhan transaksi secara akurat dan tepat waktu adalah ....",
+        "pilihan": {
+          "A": "privacy",
+          "B": "system availability",
+          "C": "contact",
+          "D": "fulfillment"
+        },
+        "kunci": "D",
+        "pembahasan": ""
+      },
+      {
+        "id": "q44",
+        "nomor": 44,
+        "pertanyaan": "Sebuah restoran ingin mengurangi kepadatan kunjungan pada jam sibuk dengan memberikan penawaran khusus kepada pengunjung yang datang pada waktu permintaan lebih rendah. Strategi yang diterapkan restoran tersebut adalah ....",
+        "pilihan": {
+          "A": "penggunaan saluran jasa alternatif",
+          "B": "pemanfaatan pihak ketiga",
+          "C": "peningkatan penggunaan jasa pada periode sepi",
+          "D": "perubahan waktu penggunaan jasa"
+        },
+        "kunci": "C",
+        "pembahasan": ""
+      },
+      {
+        "id": "q45",
+        "nomor": 45,
+        "pertanyaan": "Sebuah perusahaan transportasi menyediakan aplikasi pada telepon pintar yang memungkinkan pengguna melakukan pemesanan secara mandiri dan memperoleh akses terhadap jasa secara lebih praktis. Pemanfaatan teknologi tersebut berperan dalam peningkatan produktivitas melalui ....",
+        "pilihan": {
+          "A": "perluasan jaringan kantor pelayanan",
+          "B": "penambahan jumlah petugas operasional",
+          "C": "peningkatan kapasitas kendaraan perusahaan",
+          "D": "penggunaan saluran penghantaran jasa berbasis aplikasi"
+        },
+        "kunci": "D",
+        "pembahasan": ""
+      },
+      {
+        "id": "q46",
+        "nomor": 46,
+        "pertanyaan": "Menurut McDonald et al. (2011), jasa merupakan kegiatan yang memiliki beberapa unsur tidak berwujud dan melibatkan interaksi dengan konsumen. Ciri lain dari jasa tersebut adalah ....",
+        "pilihan": {
+          "A": "memberikan manfaat tanpa perpindahan kepemilikan",
+          "B": "menghasilkan kepemilikan barang secara langsung",
+          "C": "menghasilkan aset fisik bagi pengguna",
+          "D": "memberikan hak milik atas fasilitas penyedia"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q47",
+        "nomor": 47,
+        "pertanyaan": "Karakteristik jasa yang menunjukkan bahwa jasa tidak dapat dilihat, dirasakan, disentuh, diraba, atau didengar seperti produk fisik disebut ....",
+        "pilihan": {
+          "A": "Variability",
+          "B": "Perishability",
+          "C": "Intangibility",
+          "D": "Inseparability"
+        },
+        "kunci": "C",
+        "pembahasan": ""
+      },
+      {
+        "id": "q48",
+        "nomor": 48,
+        "pertanyaan": "Pemanfaatan teknologi digital telah membawa perubahan dalam layanan wisata. Contoh penerapan yang menunjukkan perkembangan tersebut adalah ....",
+        "pilihan": {
+          "A": "penggunaan kendaraan pribadi untuk perjalanan antarkota",
+          "B": "pemesanan hotel dan tiket perjalanan melalui platform daring",
+          "C": "pembangunan gedung perkantoran di kawasan perkotaan",
+          "D": "peningkatan produksi barang kebutuhan rumah tangga"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q49",
+        "nomor": 49,
+        "pertanyaan": "Sebuah perusahaan jasa menggunakan chatbot pada situs dan aplikasi untuk membantu pelanggan memperoleh informasi mengenai produk, melakukan pemesanan, serta mendapatkan respons secara cepat. Pemanfaatan chatbot tersebut menunjukkan peran teknologi dalam ....",
+        "pilihan": {
+          "A": "meningkatkan kemudahan interaksi dengan pelanggan",
+          "B": "memperluas bangunan kantor perusahaan",
+          "C": "mengurangi jumlah tenaga administrasi",
+          "D": "meningkatkan kapasitas penyimpanan barang"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q50",
+        "nomor": 50,
+        "pertanyaan": "Sebuah perusahaan jasa menerapkan program penghematan energi dan penggunaan bahan baku secara efisien. Dalam jangka panjang, penerapan sustainability tersebut memberikan keuntungan berupa ....",
+        "pilihan": {
+          "A": "peningkatan keuntungan melalui efisiensi operasional dan pengurangan biaya",
+          "B": "peningkatan jumlah gedung melalui perluasan fasilitas perusahaan",
+          "C": "peningkatan persediaan melalui penambahan bahan baku",
+          "D": "peningkatan kegiatan promosi melalui penambahan media pemasaran"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      }
+    ]
+  },
+  {
+    "id": "embs4429-paket-3",
+    "judulPaket": "EMBS4429 Pemasaran Jasa — Paket 3 (Soal 51–75)",
+    "topik": "Pemasaran Jasa",
+    "soal": [
+      {
+        "id": "q51",
+        "nomor": 51,
+        "pertanyaan": "Seorang pelanggan menggunakan kode QR pada ponsel untuk mengakses informasi suatu merek, kemudian memperoleh penawaran khusus melalui saluran digital perusahaan. Aktivitas tersebut menunjukkan kemampuan konsumen baru dalam ....",
+        "pilihan": {
+          "A": "menggunakan media online untuk memperoleh informasi pembelian",
+          "B": "berinteraksi secara aktif dengan perusahaan melalui sarana digital",
+          "C": "memanfaatkan media sosial untuk berbagi pendapat dan loyalitas",
+          "D": "menggunakan konektivitas seluler untuk mendukung kegiatan sehari-hari"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q52",
+        "nomor": 52,
+        "pertanyaan": "Pada proses penyediaan jasa, pelanggan tidak hanya menerima hasil akhir layanan, tetapi juga dapat terlibat secara intensif selama proses jasa berlangsung. Istilah yang digunakan untuk menggambarkan keterlibatan pelanggan dalam proses produksi jasa adalah ....",
+        "pilihan": {
+          "A": "value co-creation",
+          "B": "pro-sumption",
+          "C": "Servuction",
+          "D": "value co-production"
+        },
+        "kunci": "D",
+        "pembahasan": ""
+      },
+      {
+        "id": "q53",
+        "nomor": 53,
+        "pertanyaan": "Customer participation dalam layanan dapat dijelaskan sebagai ...",
+        "pilihan": {
+          "A": "keterlibatan konsumen dalam memperoleh manfaat dari layanan yang diberikan perusahaan melalui interaksi yang tinggi antara konsumen dan perusahaan",
+          "B": "usaha perusahaan dalam membangun hubungan dengan konsumen melalui penyediaan produk atau layanan yang dapat meningkatkan profit perusahaan",
+          "C": "proses penciptaan nilai bersama yang terjadi ketika perusahaan meningkatkan aktivitasnya untuk memenuhi kebutuhan konsumen dalam pemberian layanan",
+          "D": "usaha konsumen untuk melakukan co-producing suatu produk atau layanan, sehingga partisipasi konsumen dapat menguatkan hubungan antara perusahaan dengan konsumen"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q54",
+        "nomor": 54,
+        "pertanyaan": "Pada tahap pra-pembelian, konsumen mulai menyadari adanya kebutuhan ketika ....",
+        "pilihan": {
+          "A": "konsumen telah selesai menggunakan jasa dan mengevaluasi kepuasannya",
+          "B": "konsumen menemukan adanya perbedaan antara kondisi yang diinginkan dan kondisi yang sebenarnya terjadi",
+          "C": "konsumen telah membandingkan seluruh alternatif jasa yang tersedia",
+          "D": "konsumen telah menentukan pilihan dan melakukan transaksi pembelian"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q55",
+        "nomor": 55,
+        "pertanyaan": "Penyampaian jasa dalam kegiatan pemasaran dapat dijelaskan sebagai ...",
+        "pilihan": {
+          "A": "kegiatan perusahaan dalam mempromosikan jasa kepada konsumen",
+          "B": "periode waktu selama konsumen berinteraksi secara langsung dengan penyedia jasa",
+          "C": "tindakan perusahaan dalam menentukan harga dan kualitas jasa",
+          "D": "proses perusahaan dalam menghasilkan dan menyimpan jasa"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q56",
+        "nomor": 56,
+        "pertanyaan": "Segmentasi merupakan salah satu kegiatan penting dalam pemasaran karena membantu perusahaan memahami kelompok konsumen yang akan dilayani. Pengertian segmentasi pasar yang tepat adalah ...",
+        "pilihan": {
+          "A": "proses mengelompokkan konsumen ke dalam subkelompok berdasarkan karakteristik atau perilaku tertentu yang dapat menjadi target pasar untuk memenuhi kebutuhan, keinginan dan harapan mereka",
+          "B": "proses memilih satu kelompok konsumen yang dianggap paling menguntungkan untuk menjadi sasaran utama perusahaan",
+          "C": "proses menentukan produk yang akan ditawarkan perusahaan kepada seluruh konsumen tanpa membedakan karakteristik dan perilakunya",
+          "D": "proses menyusun strategi promosi berdasarkan jenis media yang paling banyak digunakan oleh konsumen"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q57",
+        "nomor": 57,
+        "pertanyaan": "Pada industri jasa, segmentasi dan targeting penting untuk membangun keunggulan bersaing karena perusahaan dapat ....",
+        "pilihan": {
+          "A": "menciptakan penawaran yang berbeda dari pesaing",
+          "B": "meningkatkan jumlah fasilitas fisik perusahaan",
+          "C": "memperluas wilayah operasional perusahaan",
+          "D": "menambah jumlah tenaga kerja perusahaan"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q58",
+        "nomor": 58,
+        "pertanyaan": "Sebuah maskapai penerbangan menonjolkan layanan berbiaya rendah melalui pesan yang mudah diingat pelanggan. Strategi tersebut sesuai dengan pendekatan pesaing menurut Kotler dan Keller (2020), yaitu ....",
+        "pilihan": {
+          "A": "merebut ruang pasar yang belum dikuasai",
+          "B": "mengubah persepsi terhadap merek pesaing",
+          "C": "memperkuat posisi sendiri dalam pikiran konsumen",
+          "D": "memperluas jaringan pelayanan ke pasar internasional"
+        },
+        "kunci": "C",
+        "pembahasan": ""
+      },
+      {
+        "id": "q59",
+        "nomor": 59,
+        "pertanyaan": "Sebuah perusahaan jasa ingin menarik konsumen yang tidak hanya mempertimbangkan harga, tetapi juga menginginkan layanan dengan kinerja dan keandalan di atas rata-rata. Perusahaan kemudian meningkatkan kualitas layanan dan memastikan layanan dapat diberikan secara konsisten sesuai yang dijanjikan. Bentuk diferensiasi apa yang diterapkan perusahaan tersebut?",
+        "pilihan": {
+          "A": "diferensiasi citra, karena perusahaan membangun persepsi positif mengenai mereknya",
+          "B": "diferensiasi personalia, karena perusahaan meningkatkan kemampuan karyawan dalam memberikan layanan",
+          "C": "diferensiasi produk/jasa, karena perusahaan membedakan kualitas, reliabilitas dan kinerja layanan dari penawaran pesaing",
+          "D": "diferensiasi saluran, karena perusahaan memperluas cara konsumen memperoleh dan menggunakan layanan"
+        },
+        "kunci": "C",
+        "pembahasan": ""
+      },
+      {
+        "id": "q60",
+        "nomor": 60,
+        "pertanyaan": "Hotel yang memposisikan dirinya sebagai “hotel keluarga dengan pelayanan ramah dan fasilitas lengkap untuk anak-anak.” Posisi tersebut membantu calon pelanggan mengetahui gambaran pengalaman yang akan mereka dapatkan sebelum menginap. Fungsi positioning yang ditunjukkan dalam kasus tersebut adalah ….",
+        "pilihan": {
+          "A": "menentukan kelompok pelanggan yang menjadi target utama",
+          "B": "menentukan pengalaman pelanggan yang diharapkan",
+          "C": "membedakan harga hotel dari pesaing",
+          "D": "menambah jumlah fasilitas hotel"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q61",
+        "nomor": 61,
+        "pertanyaan": "Sebuah perusahaan jasa membentuk tim yang secara rutin berdiskusi dan mengumpulkan masukan dari karyawan serta pelanggan untuk menemukan gagasan layanan baru. Aktivitas tersebut berada pada tahapan pengembangan produk/jasa yang disebut ....",
+        "pilihan": {
+          "A": "Idea Screening",
+          "B": "Concept Development and Testing",
+          "C": "Idea Generation",
+          "D": "Commercialization"
+        },
+        "kunci": "C",
+        "pembahasan": ""
+      },
+      {
+        "id": "q62",
+        "nomor": 62,
+        "pertanyaan": "Sebuah perusahaan penerbangan menggunakan pihak perantara yang memiliki kewenangan kontraktual untuk menjual layanan penerbangan kepada konsumen. Pihak perantara tersebut berperan sebagai ....",
+        "pilihan": {
+          "A": "agen pembelian",
+          "B": "agen penjualan",
+          "C": "distributor ritel",
+          "D": "penerima waralaba"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q63",
+        "nomor": 63,
+        "pertanyaan": "Dalam bauran pemasaran, harga dapat dijelaskan sebagai ...",
+        "pilihan": {
+          "A": "variabel yang digunakan perusahaan untuk menentukan karakteristik, kualitas dan manfaat produk yang ditawarkan kepada konsumen",
+          "B": "variabel yang digunakan perusahaan untuk menyampaikan informasi produk kepada konsumen melalui berbagai media promosi",
+          "C": "variabel yang digunakan perusahaan untuk memastikan produk tersedia dan mudah diperoleh konsumen di berbagai lokasi",
+          "D": "variabel yang menghasilkan pendapatan bagi perusahaan dan dapat ditetapkan dengan menambahkan persentase tertentu pada biaya produksi"
+        },
+        "kunci": "D",
+        "pembahasan": ""
+      },
+      {
+        "id": "q64",
+        "nomor": 64,
+        "pertanyaan": "Sebuah perusahaan jasa sedang menyusun program periklanan untuk memperkenalkan layanan baru kepada pasar. Dalam konsep 5M periklanan, keputusan mengenai Money berkaitan dengan ....",
+        "pilihan": {
+          "A": "penentuan anggaran periklanan",
+          "B": "penentuan sasaran penjualan",
+          "C": "pemilihan isi pesan promosi",
+          "D": "penentuan saluran penyampaian"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q65",
+        "nomor": 65,
+        "pertanyaan": "Pada tingkat partisipasi sedang, input konsumen dalam proses jasa berupa ....",
+        "pilihan": {
+          "A": "pembayaran sebagai input utama",
+          "B": "informasi, usaha personal, atau kepemilikan barang",
+          "C": "keterlibatan aktif dalam melakukan co-produce",
+          "D": "keputusan perusahaan dalam menetapkan standar layanan"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q66",
+        "nomor": 66,
+        "pertanyaan": "Sebuah hotel memiliki banyak kamar yang tersedia, sementara jumlah tamu yang menginap berada pada tingkat yang rendah. Kondisi tersebut menggambarkan ....",
+        "pilihan": {
+          "A": "excess demand",
+          "B": "excess capacity",
+          "C": "demand exceeds optimum capacity",
+          "D": "balanced at the level of optimal capacity"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q67",
+        "nomor": 67,
+        "pertanyaan": "Sebuah maskapai mencatat jumlah penumpang selama beberapa periode. Data menunjukkan pola perubahan yang berulang berdasarkan jam keberangkatan, hari dalam minggu, bulan, serta musim perjalanan. Kondisi tersebut menggambarkan ....",
+        "pilihan": {
+          "A": "The Charting of Demand Patterns",
+          "B": "Random Demand Fluctuation",
+          "C": "Predictable Cycles",
+          "D": "Demand Patterns by Market Segments"
+        },
+        "kunci": "C",
+        "pembahasan": ""
+      },
+      {
+        "id": "q68",
+        "nomor": 68,
+        "pertanyaan": "Pada strategi do nothing, penyedia jasa tidak melakukan upaya apa pun untuk menyesuaikan kapasitas dengan permintaan. Tiga kemungkinan situasi yang dapat terjadi adalah ....",
+        "pilihan": {
+          "A": "kapasitas rendah, kapasitas normal dan kapasitas tinggi",
+          "B": "permintaan meningkat, permintaan stabil dan permintaan menurun",
+          "C": "permintaan berlebihan, permintaan normal dan permintaan tidak stabil",
+          "D": "kapasitas tidak memadai, kapasitas memadai dan kapasitas berlebih"
+        },
+        "kunci": "D",
+        "pembahasan": ""
+      },
+      {
+        "id": "q69",
+        "nomor": 69,
+        "pertanyaan": "Salah satu cara yang dapat dilakukan penyedia jasa untuk menggeser permintaan dari peak times ke waktu yang tidak sibuk adalah ....",
+        "pilihan": {
+          "A": "memberikan prioritas layanan kepada konsumen tertentu",
+          "B": "menawarkan insentif berupa diskon atau voucher untuk penggunaan jasa di luar peak times",
+          "C": "mengenakan harga penuh pada saat permintaan tinggi",
+          "D": "menambah jumlah permintaan pada waktu yang sudah mencapai kapasitas maksimum"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q70",
+        "nomor": 70,
+        "pertanyaan": "Maskapai Garuda Indonesia menghadapi antrean panjang pada proses check-in menjelang waktu keberangkatan. Setelah dievaluasi, ditemukan bahwa beberapa tahapan pelayanan masih kurang efisien. Maskapai kemudian menyederhanakan alur check-in dan mendorong penumpang melakukan online check-in sebelum tiba di bandara. Langkah tersebut dilakukan untuk mengurangi waktu tunggu dan kepadatan antrean. Berdasarkan kondisi tersebut, cara mengatasi ketidaknyamanan karena antrean yang diterapkan adalah …",
+        "pilihan": {
+          "A": "menciptakan suasana pelayanan yang menyenangkan agar penumpang merasa nyaman selama menunggu antrean",
+          "B": "mendiferensiasikan susunan antrean dengan memisahkan penumpang berdasarkan jenis layanan yang digunakan",
+          "C": "menerapkan urutan operasi yang logis dan menetapkan proses pemesanan untuk mengurangi ketidakefisienan serta waktu tunggu",
+          "D": "memberikan informasi mengenai perkiraan waktu pelayanan agar penumpang dapat menyesuaikan ekspektasinya selama menunggu"
+        },
+        "kunci": "C",
+        "pembahasan": ""
+      },
+      {
+        "id": "q71",
+        "nomor": 71,
+        "pertanyaan": "Perusahaan perlu memperhatikan peran Sumber Daya Manusia (SDM) dalam mencapai keberhasilan perusahaan. Berdasarkan pernyataan tersebut, peran SDM dalam perusahaan adalah ...",
+        "pilihan": {
+          "A": "menjadi sumber keunggulan daya saing yang dapat bertahan dalam jangka panjang",
+          "B": "menjadi faktor yang menyebabkan teknologi produk semakin berkembang",
+          "C": "menjadi pengganti teknologi dalam proses produksi perusahaan",
+          "D": "menjadi sumber keunggulan daya saing yang hanya bersifat sementara"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q72",
+        "nomor": 72,
+        "pertanyaan": "Perkembangan teknologi pada era Revolusi Industri 4.0 telah menyebabkan perubahan pada perilaku konsumen, khususnya dalam menggunakan layanan. Perubahan perilaku konsumen tersebut ditunjukkan oleh ...",
+        "pilihan": {
+          "A": "konsumen semakin bergantung pada interaksi langsung dengan penyedia jasa",
+          "B": "konsumen semakin mobile, personal dan interaktif dalam memanfaatkan layanan digital",
+          "C": "konsumen semakin mengurangi penggunaan aplikasi pada perangkat digital",
+          "D": "konsumen lebih memilih layanan yang membutuhkan waktu lama untuk digunakan"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q73",
+        "nomor": 73,
+        "pertanyaan": "Salah satu aspek penting dalam konsep internal marketing yang berkaitan dengan hubungan antar-karyawan dalam perusahaan adalah ....",
+        "pilihan": {
+          "A": "setiap karyawan hanya berperan sebagai pelaksana tugas sesuai departemennya",
+          "B": "setiap karyawan dipandang sebagai internal customer sekaligus supplier yang perlu mendapatkan kepuasan kerja optimal",
+          "C": "karyawan harus memprioritaskan kepentingan pelanggan eksternal dibandingkan tujuan perusahaan",
+          "D": "setiap departemen memiliki misi dan strategi sendiri agar dapat bekerja secara lebih fleksibel"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q74",
+        "nomor": 74,
+        "pertanyaan": "Strategi pengelolaan SDM di era transformasi digital dilakukan melalui automasi proses SDM. Penerapan automasi tersebut dapat berupa ....",
+        "pilihan": {
+          "A": "penyusunan struktur organisasi secara manual",
+          "B": "pelaksanaan rapat koordinasi antardivisi",
+          "C": "pemberian penghargaan berdasarkan masa kerja",
+          "D": "penggunaan sistem digital untuk mengelola administrasi karyawan"
+        },
+        "kunci": "D",
+        "pembahasan": ""
+      },
+      {
+        "id": "q75",
+        "nomor": 75,
+        "pertanyaan": "Pada suggestion involvement empowerment, bentuk pemberdayaan karyawan ditunjukkan melalui ....",
+        "pilihan": {
+          "A": "karyawan menyampaikan gagasan untuk perbaikan pekerjaan",
+          "B": "karyawan menentukan kebijakan strategis perusahaan",
+          "C": "karyawan mengelola seluruh kegiatan operasional",
+          "D": "karyawan menetapkan struktur organisasi perusahaan"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      }
+    ]
+  },
+  {
+    "id": "embs4429-paket-4",
+    "judulPaket": "EMBS4429 Pemasaran Jasa — Paket 4 (Soal 76–101)",
+    "topik": "Pemasaran Jasa",
+    "soal": [
+      {
+        "id": "q76",
+        "nomor": 76,
+        "pertanyaan": "Pandangan bahwa konsumen merupakan revenue stream dan source of profit yang dapat mempertahankan keuntungan perusahaan dalam jangka panjang, disebut ....",
+        "pilihan": {
+          "A": "Customer Relationship Management (CRM)",
+          "B": "Customer Lifetime Value (CLV)",
+          "C": "Customer Satisfaction",
+          "D": "Customer Equity"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q77",
+        "nomor": 77,
+        "pertanyaan": "Transformasi digital dapat meningkatkan relationship dengan pelanggan melalui interaksi yang lebih cepat dan responsif. Penerapan strategi tersebut dapat dilakukan dengan ....",
+        "pilihan": {
+          "A": "menyediakan layanan chat digital untuk merespons pertanyaan pelanggan secara cepat",
+          "B": "menetapkan jadwal pelayanan berdasarkan keputusan pimpinan",
+          "C": "menyusun laporan penjualan secara berkala untuk kebutuhan internal",
+          "D": "mencetak informasi produk untuk dibagikan kepada pelanggan"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q78",
+        "nomor": 78,
+        "pertanyaan": "Ketika konsumen menjadi loyal, perusahaan memperoleh nilai strategik karena ....",
+        "pilihan": {
+          "A": "perusahaan dapat mengurangi seluruh aktivitas pemasaran kepada konsumen",
+          "B": "loyalitas konsumen dapat memperkuat hubungan jangka panjang dan mendukung keunggulan perusahaan dalam persaingan",
+          "C": "perusahaan tidak perlu lagi melakukan inovasi karena konsumen akan tetap menggunakan jasa",
+          "D": "konsumen loyal menjamin perusahaan tidak akan kehilangan konsumen baru"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q79",
+        "nomor": 79,
+        "pertanyaan": "Perusahaan jasa menggunakan tahapan dalam membangun loyalitas konsumen agar proses pengelolaan hubungan pelanggan dapat dilakukan secara ....",
+        "pilihan": {
+          "A": "sistematis",
+          "B": "spontan",
+          "C": "individual",
+          "D": "sementara"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q80",
+        "nomor": 80,
+        "pertanyaan": "Dalam membangun loyalitas konsumen, penerapan personalisasi layanan paling tepat ditunjukkan oleh tindakan perusahaan ....",
+        "pilihan": {
+          "A": "memberikan rekomendasi layanan yang sama kepada seluruh pelanggan berdasarkan layanan yang sedang dipromosikan",
+          "B": "menggunakan riwayat perilaku pelanggan untuk menyesuaikan rekomendasi dan memberikan pengingat penggunaan layanan yang relevan",
+          "C": "memberikan pengingat penggunaan layanan secara berkala kepada seluruh pelanggan dengan frekuensi yang sama",
+          "D": "mengandalkan preferensi umum pelanggan tanpa menghubungkannya dengan data perilaku dalam memberikan rekomendasi"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q81",
+        "nomor": 81,
+        "pertanyaan": "Seorang pelanggan ingin menyampaikan ketidakpuasannya terhadap pelayanan sebuah hotel melalui sarana komunikasi yang disediakan oleh perusahaan. Media yang dapat digunakan pelanggan untuk menyampaikan komplain adalah ....",
+        "pilihan": {
+          "A": "kotak saran",
+          "B": "program penghargaan",
+          "C": "katalog produk",
+          "D": "laporan keuangan"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q82",
+        "nomor": 82,
+        "pertanyaan": "Sebuah perusahaan jasa menerima umpan balik bahwa sebagian pelanggan merasa kecewa terhadap pengalaman layanan yang mereka terima. Namun, tidak semua pelanggan yang mengalami kekecewaan menyampaikan keluhannya kepada perusahaan. Sebagian pelanggan memilih untuk tetap melanjutkan aktivitasnya tanpa menghubungi perusahaan, menyampaikan keluhan kepada pelanggan lain, ataupun meminta bantuan pihak lain. Dalam konteks perilaku pelanggan terhadap ketidakpuasan, kondisi tersebut menunjukkan respons ...",
+        "pilihan": {
+          "A": "pelanggan menyampaikan ketidakpuasan kepada penyedia jasa dengan harapan memperoleh penjelasan atau perbaikan atas layanan",
+          "B": "pelanggan menyebarkan pengalaman negatif kepada lingkungan sosialnya sebagai bentuk respons terhadap ketidakpuasan",
+          "C": "pelanggan memilih doing nothing karena menilai upaya untuk menyampaikan keluhan tidak sebanding dengan waktu atau hasil yang mungkin diperoleh",
+          "D": "pelanggan melibatkan pihak ketiga untuk memperoleh penyelesaian ketika penyedia jasa tidak mampu memenuhi harapannya"
+        },
+        "kunci": "C",
+        "pembahasan": ""
+      },
+      {
+        "id": "q83",
+        "nomor": 83,
+        "pertanyaan": "Petugas mendengarkan penjelasan pelanggan terkait complain. Selanjutnya, meminta maaf dan menawarkan penyelesaian kemudian perusahaan menelusuri penyebab masalah dan memperbaiki prosedur pelayanan. Setelah masalah diselesaikan, petugas kembali meyakinkan pelanggan mengenai kualitas layanan perusahaan. Rangkaian tindakan tersebut menjelaskan bahwa penanganan komplain sebagai peluang untuk mempertahankan pelanggan dilakukan dengan ...",
+        "pilihan": {
+          "A": "memusatkan penanganan pada penyelesaian keluhan pelanggan agar masalah dapat segera ditutup tanpa memerlukan evaluasi lebih lanjut",
+          "B": "mengutamakan pemberian kompensasi kepada pelanggan sebagai bentuk tanggung jawab perusahaan atas ketidakpuasan yang terjadi",
+          "C": "menangani keluhan sekaligus memperbaiki penyebab masalah dan membangun kembali keyakinan pelanggan terhadap kualitas jasa perusahaan",
+          "D": "mengutamakan perbaikan prosedur internal perusahaan agar kemungkinan munculnya komplain serupa dapat diminimalkan"
+        },
+        "kunci": "C",
+        "pembahasan": ""
+      },
+      {
+        "id": "q84",
+        "nomor": 84,
+        "pertanyaan": "Sebuah perusahaan jasa mengalami kegagalan dalam penyampaian layanan kepada pelanggan. Manajemen kemudian merancang tindakan perbaikan secara sistematis agar pengalaman pelanggan dapat diperbaiki dan perusahaan memperoleh pembelajaran untuk meningkatkan layanan secara berkesinambungan. Alasan utama perusahaan melakukan perancangan strategi pemulihan jasa tersebut adalah ....",
+        "pilihan": {
+          "A": "memperluas jangkauan pasar melalui berbagai saluran pemasaran",
+          "B": "meningkatkan jumlah variasi layanan sesuai kebutuhan pelanggan",
+          "C": "mempercepat proses transaksi melalui pemanfaatan teknologi digital",
+          "D": "meningkatkan kinerja jasa melalui informasi yang diperoleh dari proses pemulihan"
+        },
+        "kunci": "D",
+        "pembahasan": ""
+      },
+      {
+        "id": "q85",
+        "nomor": 85,
+        "pertanyaan": "Dalam penanganan komplain, response quickly penting dilakukan oleh penyedia jasa karena konsumen membutuhkan ....",
+        "pilihan": {
+          "A": "kesempatan untuk menyampaikan keluhan melalui berbagai saluran yang tersedia",
+          "B": "prosedur pengaduan yang memungkinkan keluhan diteruskan kepada unit lain",
+          "C": "kebebasan untuk menentukan karyawan yang akan menangani keluhannya",
+          "D": "penanganan masalah secara cepat agar keluhan dapat segera memperoleh solusi"
+        },
+        "kunci": "D",
+        "pembahasan": ""
+      },
+      {
+        "id": "q86",
+        "nomor": 86,
+        "pertanyaan": "Sebuah perusahaan kosmetik merancang pengalaman merek dengan menampilkan desain toko yang menarik dan aroma khas produk, membangun suasana emosional yang menyenangkan, memberikan aktivitas interaktif yang mendorong konsumen mencoba produk serta mengaitkan pengalaman tersebut dengan identitas dan komunitas pengguna. Dimensi experiential marketing yang paling mencerminkan keterkaitan pengalaman tersebut dengan lingkungan eksternal konsumen adalah ....",
+        "pilihan": {
+          "A": "sense",
+          "B": "feel",
+          "C": "act",
+          "D": "relate"
+        },
+        "kunci": "D",
+        "pembahasan": ""
+      },
+      {
+        "id": "q87",
+        "nomor": 87,
+        "pertanyaan": "Untuk membangun Digital Customer Experience (DCX), perusahaan menghadapi berbagai tantangan untuk memberikan pengalaman yang sesuai dengan harapan pelanggan. Salah satu tantangan tersebut adalah ....",
+        "pilihan": {
+          "A": "menentukan lokasi kantor perusahaan",
+          "B": "mengatur jumlah tenaga kerja pada setiap divisi",
+          "C": "menjaga konsistensi pengalaman pelanggan pada berbagai platform daring",
+          "D": "menetapkan struktur organisasi sesuai dengan ukuran perusahaan"
+        },
+        "kunci": "C",
+        "pembahasan": ""
+      },
+      {
+        "id": "q88",
+        "nomor": 88,
+        "pertanyaan": "Dalam penerapan model e-SQ pada bisnis online, perbedaan persepsi mengenai kualitas jasa dapat dipengaruhi oleh pengalaman pelanggan saat menggunakan layanan. Dimensi yang berkaitan dengan kemampuan situs dalam memenuhi kebutuhan transaksi secara akurat dan tepat waktu adalah ....",
+        "pilihan": {
+          "A": "privacy",
+          "B": "system availability",
+          "C": "contact",
+          "D": "fulfillment"
+        },
+        "kunci": "D",
+        "pembahasan": ""
+      },
+      {
+        "id": "q89",
+        "nomor": 89,
+        "pertanyaan": "Beberapa masalah utama dalam pengukuran produktivitas jasa meliputi ....",
+        "pilihan": {
+          "A": "mengukur kuantitas dan kualitas input-output serta mengoperasionalkan hubungan antar faktor input-output",
+          "B": "menentukan harga jasa, mengukur kepuasan pelanggan serta meningkatkan jumlah output",
+          "C": "menentukan jumlah tenaga kerja, menetapkan standar pelayanan serta mengendalikan biaya operasional",
+          "D": "mengukur kepuasan konsumen, menentukan harga jasa serta meningkatkan kualitas output"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q90",
+        "nomor": 90,
+        "pertanyaan": "Berikut merupakan manfaat platform layanan berbasis cloud dalam mendukung operasional perusahaan jasa, kecuali ....",
+        "pilihan": {
+          "A": "meningkatkan fleksibilitas kerja dengan memungkinkan tim di berbagai lokasi tetap terhubung dan berkolaborasi",
+          "B": "mendukung pengawasan sumber daya dan proyek secara real-time untuk membantu perusahaan merespons kondisi operasional",
+          "C": "memusatkan pengelolaan sumber daya pada akses informasi yang dapat digunakan bersama oleh tim untuk mendukung keputusan operasional",
+          "D": "meningkatkan efektivitas pengawasan dengan memungkinkan perusahaan menunda pengambilan keputusan sampai seluruh informasi operasional tersedia secara lengkap"
+        },
+        "kunci": "D",
+        "pembahasan": ""
+      },
+      {
+        "id": "q91",
+        "nomor": 91,
+        "pertanyaan": "Pada konteks pemasaran tradisional, jasa didefinisikan sebagai sesuatu yang …",
+        "pilihan": {
+          "A": "memiliki bentuk fisik dan dapat disimpan",
+          "B": "tidak berwujud, sedangkan produk bersifat berwujud",
+          "C": "dapat dimiliki secara fisik oleh konsumen",
+          "D": "selalu berbentuk barang yang dapat dilihat"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q92",
+        "nomor": 92,
+        "pertanyaan": "Karakteristik jasa yang menunjukkan bahwa proses produksi dan konsumsi jasa terjadi secara bersamaan disebut ....",
+        "pilihan": {
+          "A": "Intangibility",
+          "B": "Inseparability",
+          "C": "Variability",
+          "D": "Perishability"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q93",
+        "nomor": 93,
+        "pertanyaan": "Pemanfaatan teknologi digital telah membawa perubahan dalam layanan wisata. Contoh penerapan yang menunjukkan perkembangan tersebut adalah ....",
+        "pilihan": {
+          "A": "penggunaan kendaraan pribadi untuk perjalanan antarkota",
+          "B": "pemesanan hotel dan tiket perjalanan melalui platform daring",
+          "C": "pembangunan gedung perkantoran di kawasan perkotaan",
+          "D": "peningkatan produksi barang kebutuhan rumah tangga"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q94",
+        "nomor": 94,
+        "pertanyaan": "Augmented Reality (AR) merupakan teknologi yang memungkinkan ....",
+        "pilihan": {
+          "A": "pengguna berinteraksi dengan dunia virtual yang sepenuhnya menggantikan dunia nyata",
+          "B": "objek atau informasi digital ditampilkan dan dipadukan dengan lingkungan dunia nyata",
+          "C": "perangkat digital digunakan hanya untuk menyimpan informasi dalam bentuk teks",
+          "D": "pengguna mengakses internet tanpa memerlukan perangkat yang memiliki layar"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q95",
+        "nomor": 95,
+        "pertanyaan": "Go-Jek menawarkan pilihan motor listrik dan mobil listrik pada layanan transportasinya. Hal yang dilakukan Go-Jek tersebut merupakan bentuk penciptaan nilai melalui ...",
+        "pilihan": {
+          "A": "inovasi layanan yang mendukung keberlanjutan",
+          "B": "peningkatan kapasitas produksi kendaraan",
+          "C": "perluasan pasar tanpa memperhatikan lingkungan",
+          "D": "pengurangan penggunaan teknologi dalam layanan"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q96",
+        "nomor": 96,
+        "pertanyaan": "Kemudahan konsumen dalam mengakses informasi melalui media online telah mengubah proses pengambilan keputusan pembelian. Konsumen dapat membandingkan harga dan fitur, membaca ulasan pengguna, memesan produk dari berbagai tempat dan waktu, serta melakukan showrooming. Kondisi tersebut memiliki implikasi bagi pelaku usaha jasa, yaitu …",
+        "pilihan": {
+          "A": "perusahaan perlu membatasi informasi produk agar konsumen tidak terlalu banyak membandingkan alternatif",
+          "B": "perusahaan perlu meningkatkan transparansi karena konsumen memiliki kemampuan lebih besar untuk menelusuri dan membandingkan informasi layanan",
+          "C": "perusahaan perlu memusatkan seluruh aktivitas pemasaran pada interaksi langsung agar konsumen tidak beralih ke saluran online",
+          "D": "perusahaan perlu mengurangi variasi saluran informasi agar konsumen lebih mudah diarahkan pada produk yang ditawarkan"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q97",
+        "nomor": 97,
+        "pertanyaan": "Dalam konsep value co-creation: value co-production menunjukkan bahwa konsumen ....",
+        "pilihan": {
+          "A": "menjadi bagian dalam proses menghasilkan produk atau layanan",
+          "B": "menerima layanan berdasarkan standar yang ditetapkan perusahaan",
+          "C": "memberikan penilaian terhadap harga produk yang ditawarkan",
+          "D": "memperoleh informasi produk melalui media komunikasi perusahaan"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q98",
+        "nomor": 98,
+        "pertanyaan": "Customer participation dalam layanan dapat dijelaskan sebagai ...",
+        "pilihan": {
+          "A": "keterlibatan konsumen dalam memperoleh manfaat dari layanan yang diberikan perusahaan melalui interaksi yang tinggi antara konsumen dan perusahaan",
+          "B": "usaha perusahaan dalam membangun hubungan dengan konsumen melalui penyediaan produk atau layanan yang dapat meningkatkan profit perusahaan",
+          "C": "proses penciptaan nilai bersama yang terjadi ketika perusahaan meningkatkan aktivitasnya untuk memenuhi kebutuhan konsumen dalam pemberian layanan",
+          "D": "usaha konsumen untuk melakukan co-producing suatu produk atau layanan, sehingga partisipasi konsumen dapat menguatkan hubungan antara perusahaan dengan konsumen"
+        },
+        "kunci": "D",
+        "pembahasan": ""
+      },
+      {
+        "id": "q99",
+        "nomor": 99,
+        "pertanyaan": "Pada Step 2: Information Search, konsumen melakukan pencarian informasi untuk ....",
+        "pilihan": {
+          "A": "memahami secara lengkap produk jasa yang akan dikonsumsi",
+          "B": "membandingkan penawaran dari berbagai penyedia jasa",
+          "C": "menentukan keputusan akhir untuk membeli produk jasa",
+          "D": "menilai kinerja jasa setelah layanan diterima"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q100",
+        "nomor": 100,
+        "pertanyaan": "Seorang pasien datang ke rumah sakit untuk mendapatkan pelayanan. Selama proses layanan, pasien harus hadir secara langsung, berinteraksi dengan dokter dan perawat, serta mengikuti beberapa prosedur pelayanan yang dilakukan secara tatap muka. Berdasarkan tingkat kontak antara konsumen dan penyedia jasa, pola penyampaian jasa tersebut termasuk ....",
+        "pilihan": {
+          "A": "low contact",
+          "B": "medium contact",
+          "C": "high contact",
+          "D": "self-service contact"
+        },
+        "kunci": "C",
+        "pembahasan": ""
+      },
+      {
+        "id": "q101",
+        "nomor": 101,
+        "pertanyaan": "Perusahaan jasa akan meluncurkan layanan baru. Sebelum layanan tersebut ditawarkan ke pasar, perusahaan telah menetapkan kelompok konsumen yang menjadi sasaran berdasarkan karakteristik tertentu yang telah ditentukan sebelumnya. Jenis segmentasi apa yang diterapkan perusahaan tersebut?",
+        "pilihan": {
+          "A": "Post-hoc segmentation",
+          "B": "A-priori segmentation",
+          "C": "Behavioral segmentation",
+          "D": "Benefit segmentation"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      }
+    ]
+  },
+  {
+    "id": "embs4429-paket-5",
+    "judulPaket": "EMBS4429 Pemasaran Jasa — Paket 5 (Soal 102–135)",
+    "topik": "Pemasaran Jasa",
+    "soal": [
+      {
+        "id": "q102",
+        "nomor": 102,
+        "pertanyaan": "Sebuah perusahaan jasa secara berkala mengamati kondisi lingkungan bisnis dan memperbarui pendekatan pemasarannya agar tetap relevan dengan perkembangan yang terjadi. Tindakan tersebut menunjukkan urgensi segmenting dan targeting berupa ....",
+        "pilihan": {
+          "A": "penyesuaian dengan tren pasar",
+          "B": "diferensiasi jasa",
+          "C": "fokus sumber daya pada segmen yang menguntungkan",
+          "D": "pengembangan layanan yang lebih tepat"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q103",
+        "nomor": 103,
+        "pertanyaan": "Sebuah maskapai penerbangan menonjolkan layanan berbiaya rendah melalui pesan yang mudah diingat pelanggan. Strategi tersebut sesuai dengan pendekatan pesaing menurut Kotler dan Keller (2020), yaitu ....",
+        "pilihan": {
+          "A": "merebut ruang pasar yang belum dikuasai",
+          "B": "mengubah persepsi terhadap merek pesaing",
+          "C": "memperkuat posisi sendiri dalam pikiran konsumen",
+          "D": "memperluas jaringan pelayanan ke pasar internasional"
+        },
+        "kunci": "C",
+        "pembahasan": ""
+      },
+      {
+        "id": "q104",
+        "nomor": 104,
+        "pertanyaan": "Sebuah perusahaan jasa ingin menarik konsumen yang tidak hanya mempertimbangkan harga, tetapi juga menginginkan layanan dengan kinerja dan keandalan di atas rata-rata. Perusahaan kemudian meningkatkan kualitas layanan dan memastikan layanan dapat diberikan secara konsisten sesuai yang dijanjikan. Bentuk diferensiasi apa yang diterapkan perusahaan tersebut?",
+        "pilihan": {
+          "A": "diferensiasi citra, karena perusahaan membangun persepsi positif mengenai mereknya",
+          "B": "diferensiasi personalia, karena perusahaan meningkatkan kemampuan karyawan dalam memberikan layanan",
+          "C": "diferensiasi produk/jasa, karena perusahaan membedakan kualitas, reliabilitas dan kinerja layanan dari penawaran pesaing",
+          "D": "diferensiasi saluran, karena perusahaan memperluas cara konsumen memperoleh dan menggunakan layanan"
+        },
+        "kunci": "C",
+        "pembahasan": ""
+      },
+      {
+        "id": "q105",
+        "nomor": 105,
+        "pertanyaan": "Sebuah perusahaan jasa menawarkan pengalaman yang memiliki keunikan dibandingkan pesaing sehingga pelanggan terdorong untuk melakukan pembelian kembali. Kondisi tersebut menunjukkan manfaat diferensiasi berupa ....",
+        "pilihan": {
+          "A": "meningkatkan loyalitas pelanggan",
+          "B": "memperluas jaringan distribusi",
+          "C": "meningkatkan kapasitas operasional",
+          "D": "menambah variasi kegiatan promosi"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q106",
+        "nomor": 106,
+        "pertanyaan": "Dalam mendesain konsep jasa, proses penghantaran (delivery process) perlu memperhatikan beberapa aspek agar penyampaian produk inti dan jasa pendukung dapat berjalan sesuai kebutuhan konsumen. Salah satu aspek yang perlu diperhatikan adalah ....",
+        "pilihan": {
+          "A": "manfaat utama yang dibeli konsumen",
+          "B": "dukungan jasa yang meningkatkan perceived value",
+          "C": "durasi penyampaian layanan kepada konsumen",
+          "D": "identitas merek yang membangun citra perusahaan"
+        },
+        "kunci": "C",
+        "pembahasan": ""
+      },
+      {
+        "id": "q107",
+        "nomor": 107,
+        "pertanyaan": "Pada saluran distribusi jasa, agen memiliki peran sebagai perantara yang membantu penyedia jasa dalam kegiatan pemasaran. Pengertian agen yang tepat adalah ....",
+        "pilihan": {
+          "A": "pihak yang menyediakan layanan utama kepada konsumen",
+          "B": "pihak yang mengelola kepemilikan produk milik perusahaan induk",
+          "C": "perantara yang bertindak atas nama perusahaan induk dan berwenang membuat perjanjian dengan konsumen",
+          "D": "pihak yang menggunakan jasa untuk memenuhi kebutuhan pribadi"
+        },
+        "kunci": "C",
+        "pembahasan": ""
+      },
+      {
+        "id": "q108",
+        "nomor": 108,
+        "pertanyaan": "Dalam bauran pemasaran, harga dapat dijelaskan sebagai ...",
+        "pilihan": {
+          "A": "variabel yang digunakan perusahaan untuk menentukan karakteristik, kualitas dan manfaat produk yang ditawarkan kepada konsumen",
+          "B": "variabel yang digunakan perusahaan untuk menyampaikan informasi produk kepada konsumen melalui berbagai media promosi",
+          "C": "variabel yang digunakan perusahaan untuk memastikan produk tersedia dan mudah diperoleh konsumen di berbagai lokasi",
+          "D": "variabel yang menghasilkan pendapatan bagi perusahaan dan dapat ditetapkan dengan menambahkan persentase tertentu pada biaya produksi"
+        },
+        "kunci": "D",
+        "pembahasan": ""
+      },
+      {
+        "id": "q109",
+        "nomor": 109,
+        "pertanyaan": "Pada pengembangan program periklanan jasa, mission berkaitan dengan ....",
+        "pilihan": {
+          "A": "penentuan anggaran periklanan",
+          "B": "pemilihan media penyampaian iklan",
+          "C": "penetapan sasaran dan tujuan penjualan",
+          "D": "pengukuran hasil kegiatan periklanan"
+        },
+        "kunci": "C",
+        "pembahasan": ""
+      },
+      {
+        "id": "q110",
+        "nomor": 110,
+        "pertanyaan": "Menurut Zeithaml, Marry dan Dwayne (2023), tingkat partisipasi konsumen ketika kehadiran konsumen diperlukan selama penyajian jasa, tetapi jasa dapat distandardisasi, disebut ....",
+        "pilihan": {
+          "A": "high participation",
+          "B": "moderate participation",
+          "C": "low participation",
+          "D": "active participation"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q111",
+        "nomor": 111,
+        "pertanyaan": "Kondisi ketika seluruh permintaan konsumen masih dapat dipenuhi, tetapi kualitas jasa tidak dapat diberikan secara optimal karena kapasitas digunakan secara berlebihan disebut ....",
+        "pilihan": {
+          "A": "excess demand",
+          "B": "excess capacity",
+          "C": "demand and supply are balanced at the level of optimal capacity",
+          "D": "demand exceeds optimum capacity"
+        },
+        "kunci": "D",
+        "pembahasan": ""
+      },
+      {
+        "id": "q112",
+        "nomor": 112,
+        "pertanyaan": "Sebuah restoran mencatat jumlah kunjungan pelanggan berdasarkan data per jam, harian, mingguan, dan tahunan. Setelah data tersebut tersusun, manajemen mengamati adanya pola berulang pada periode tertentu sehingga dapat memperkirakan kondisi kunjungan berikutnya. Konsep yang menggambarkan kondisi tersebut adalah ....",
+        "pilihan": {
+          "A": "the charting of demand patterns",
+          "B": "predictable cycles",
+          "C": "random demand fluctuation",
+          "D": "demand patterns by market segments"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q113",
+        "nomor": 113,
+        "pertanyaan": "Sebuah restoran mengalami peningkatan jumlah pengunjung pada jam makan malam. Pengelola menyediakan mekanisme giliran yang teratur agar pelanggan dapat memperoleh tempat duduk sesuai urutan pelayanan. Strategi pengelolaan permintaan yang diterapkan adalah ....",
+        "pilihan": {
+          "A": "meningkatkan permintaan melalui promosi",
+          "B": "mengalihkan kunjungan ke waktu lain",
+          "C": "menyimpan permintaan dengan sistem antrean formal",
+          "D": "menyediakan layanan tambahan pada waktu sibuk"
+        },
+        "kunci": "C",
+        "pembahasan": ""
+      },
+      {
+        "id": "q114",
+        "nomor": 114,
+        "pertanyaan": "Salah satu cara yang dapat dilakukan penyedia jasa untuk menggeser permintaan dari peak times ke waktu yang tidak sibuk adalah ....",
+        "pilihan": {
+          "A": "memberikan prioritas layanan kepada konsumen tertentu",
+          "B": "menawarkan insentif berupa diskon atau voucher untuk penggunaan jasa di luar peak times",
+          "C": "mengenakan harga penuh pada saat permintaan tinggi",
+          "D": "menambah jumlah permintaan pada waktu yang sudah mencapai kapasitas maksimum"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q115",
+        "nomor": 115,
+        "pertanyaan": "Sebuah bank menggunakan mesin yang mengeluarkan nomor urut setelah nasabah menekan tombol pada mesin. Nasabah kemudian menunggu sambil melihat nomor yang dipanggil pada layar hingga memperoleh layanan. Sistem antrean yang diterapkan bank tersebut adalah ....",
+        "pilihan": {
+          "A": "multiple queue",
+          "B": "single queue",
+          "C": "take a number",
+          "D": "express service"
+        },
+        "kunci": "C",
+        "pembahasan": ""
+      },
+      {
+        "id": "q116",
+        "nomor": 116,
+        "pertanyaan": "Dalam pengelolaan SDM pada perusahaan jasa, fungsi pemberdayaan (empowerment) terutama bertujuan untuk ....",
+        "pilihan": {
+          "A": "memberikan kewenangan kepada karyawan agar dapat mengambil keputusan dalam batas tanggung jawabnya saat melayani konsumen",
+          "B": "memusatkan seluruh pengambilan keputusan pada manajemen agar pelayanan berjalan sesuai prosedur",
+          "C": "mengurangi tanggung jawab karyawan dengan menyerahkan penyelesaian masalah kepada atasan",
+          "D": "memberikan kebebasan kepada karyawan untuk mengabaikan prosedur perusahaan demi memenuhi keinginan konsumen"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q117",
+        "nomor": 117,
+        "pertanyaan": "Di era industri 4.0, sebuah perusahaan jasa menggunakan teknologi yang menampilkan objek atau informasi digital secara langsung pada lingkungan nyata untuk membantu karyawan dalam menjalankan tugas. Teknologi yang digunakan adalah ....",
+        "pilihan": {
+          "A": "Big Data",
+          "B": "Internet of Things",
+          "C": "Cloud Computing",
+          "D": "Augmented Reality (AR)"
+        },
+        "kunci": "D",
+        "pembahasan": ""
+      },
+      {
+        "id": "q118",
+        "nomor": 118,
+        "pertanyaan": "Salah satu program dalam implementasi konsep internal marketing yang ditujukan untuk karyawan guna memberikan pengetahuan mengenai strategi kerja, sikap, kemampuan berkomunikasi, serta pemahaman tentang konsumen adalah ....",
+        "pilihan": {
+          "A": "Management Support and Internal Interactive Communication",
+          "B": "Personnel Administration Tools and Human Resources Management",
+          "C": "Developing a Service Culture",
+          "D": "Training"
+        },
+        "kunci": "D",
+        "pembahasan": ""
+      },
+      {
+        "id": "q119",
+        "nomor": 119,
+        "pertanyaan": "Sebuah perusahaan jasa memberikan kesempatan kepada karyawan untuk menentukan cara menghadapi masalah pelanggan dalam lingkup pekerjaannya. Strategi pengelolaan SDM yang diterapkan perusahaan tersebut adalah ....",
+        "pilihan": {
+          "A": "pemberdayaan karyawan",
+          "B": "pelatihan dan pengembangan",
+          "C": "motivasi dan penghargaan",
+          "D": "keterlibatan karyawan"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q120",
+        "nomor": 120,
+        "pertanyaan": "Perhatikan pernyataan berikut mengenai fitur penting dalam control model yang dikonsentrasikan pada top management. 1. Informasi mengenai kinerja perusahaan menjadi salah satu fitur penting dalam pengelolaan karyawan. 2. Penghargaan karyawan dapat didasarkan pada kinerja perusahaan melalui profit sharing dan kepemilikan saham. 3. Pengetahuan yang diberikan kepada pegawai memungkinkan mereka memahami dan berkontribusi terhadap kinerja perusahaan, termasuk melalui keahlian memecahkan masalah. 4. Kekuatan untuk membuat keputusan yang memengaruhi prosedur kerja dan arahan perusahaan diwujudkan melalui siklus kualitas dan tim manajemen diri. 5. Seluruh kekuatan pengambilan keputusan diserahkan sepenuhnya kepada pegawai tanpa keterlibatan atau pengendalian dari manajemen. Kombinasi pernyataan yang tepat adalah ....",
+        "pilihan": {
+          "A": "1, 2, 3 dan 5",
+          "B": "1, 2, 3 dan 4",
+          "C": "1, 3, 4 dan 5",
+          "D": "2, 3, 4 dan 5"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q121",
+        "nomor": 121,
+        "pertanyaan": "Pelanggan yang loyal dapat memberikan manfaat bagi perusahaan jasa dalam pengelolaan sumber daya manusia, yang meliputi ....",
+        "pilihan": {
+          "A": "berkontribusi dalam co-production, memiliki harapan yang lebih realistis, dan membantu mempertahankan karyawan",
+          "B": "meningkatkan pembelian, mengurangi biaya pencarian pelanggan, dan memahami kebutuhan pelanggan",
+          "C": "mendorong word of mouth, mengurangi biaya promosi, dan memperluas komunikasi perusahaan",
+          "D": "memperoleh keyakinan terhadap perusahaan, membangun hubungan sosial, dan mendapatkan perlakuan istimewa"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q122",
+        "nomor": 122,
+        "pertanyaan": "Sebuah perusahaan jasa memanfaatkan data pelanggan untuk memahami kebutuhan, preferensi, dan perilaku setiap pengguna. Cara transformasi digital untuk meningkatkan hubungan dengan pelanggan melalui personalisasi layanan dapat dilakukan melalui ....",
+        "pilihan": {
+          "A": "penyesuaian layanan berdasarkan informasi pelanggan",
+          "B": "penyediaan layanan melalui berbagai lokasi",
+          "C": "percepatan komunikasi melalui saluran digital",
+          "D": "pemanfaatan masukan untuk evaluasi layanan"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q123",
+        "nomor": 123,
+        "pertanyaan": "Ketika konsumen menjadi loyal, perusahaan memperoleh nilai strategik karena ....",
+        "pilihan": {
+          "A": "perusahaan dapat mengurangi seluruh aktivitas pemasaran kepada konsumen",
+          "B": "loyalitas konsumen dapat memperkuat hubungan jangka panjang dan mendukung keunggulan perusahaan dalam persaingan",
+          "C": "perusahaan tidak perlu lagi melakukan inovasi karena konsumen akan tetap menggunakan jasa",
+          "D": "konsumen loyal menjamin perusahaan tidak akan kehilangan konsumen baru"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q124",
+        "nomor": 124,
+        "pertanyaan": "Perusahaan perlu membangun ikatan loyalitas agar first time buyer terdorong menjadi repeat buyer. Salah satu strategi yang dapat diterapkan adalah ....",
+        "pilihan": {
+          "A": "memberikan pengalaman layanan yang memuaskan dan konsisten",
+          "B": "menawarkan produk kepada segmen pasar yang berbeda",
+          "C": "memperluas jaringan distribusi ke wilayah baru",
+          "D": "meningkatkan jumlah variasi produk yang tersedia"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q125",
+        "nomor": 125,
+        "pertanyaan": "Penggunaan aplikasi mobile dalam layanan transportasi dapat membantu pelanggan melakukan pemesanan, memperoleh informasi layanan, dan mengakses layanan dengan lebih mudah. Berdasarkan kondisi tersebut, pemanfaatan platform digital dapat membangun loyalitas melalui ...",
+        "pilihan": {
+          "A": "pemberian penghargaan kepada pelanggan berdasarkan frekuensi penggunaan layanan",
+          "B": "pemberian layanan yang sepenuhnya disesuaikan dengan karakteristik setiap pelanggan",
+          "C": "pembentukan hubungan personal melalui komunikasi langsung antara karyawan dan pelanggan",
+          "D": "pemberian kemudahan dan kenyamanan kepada pelanggan dalam mengakses layanan"
+        },
+        "kunci": "D",
+        "pembahasan": ""
+      },
+      {
+        "id": "q126",
+        "nomor": 126,
+        "pertanyaan": "Mengapa komplain konsumen akibat kegagalan jasa dapat menjadi informasi penting bagi penyedia jasa?",
+        "pilihan": {
+          "A": "Komplain menunjukkan bahwa konsumen pasti akan berpindah ke kompetitor",
+          "B": "Komplain dapat menjadi masukan bagi penyedia jasa untuk mengetahui kegagalan layanan dan melakukan perbaikan",
+          "C": "Komplain menunjukkan bahwa seluruh konsumen mengalami ketidakpuasan terhadap layanan",
+          "D": "Komplain membuat penyedia jasa tidak perlu melakukan evaluasi terhadap layanan"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q127",
+        "nomor": 127,
+        "pertanyaan": "Seorang pelanggan merasa kecewa setelah menggunakan layanan sebuah perusahaan. Dalam menghadapi pengalaman tersebut, terdapat tiga bentuk respons pelanggan untuk complain yaitu ....",
+        "pilihan": {
+          "A": "melakukan pembelian ulang, memberikan rekomendasi, dan mengikuti program loyalitas",
+          "B": "berhenti membeli, menyampaikan keluhan kepada perusahaan, dan mengadu melalui media",
+          "C": "mencari informasi, membandingkan penawaran, dan memilih penyedia jasa",
+          "D": "memberikan masukan, menerima solusi, dan menggunakan layanan tambahan"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q128",
+        "nomor": 128,
+        "pertanyaan": "Petugas mendengarkan penjelasan pelanggan terkait complain. Selanjutnya, meminta maaf dan menawarkan penyelesaian kemudian perusahaan menelusuri penyebab masalah dan memperbaiki prosedur pelayanan. Setelah masalah diselesaikan, petugas kembali meyakinkan pelanggan mengenai kualitas layanan perusahaan. Rangkaian tindakan tersebut menjelaskan bahwa penanganan komplain sebagai peluang untuk mempertahankan pelanggan dilakukan dengan ...",
+        "pilihan": {
+          "A": "memusatkan penanganan pada penyelesaian keluhan pelanggan agar masalah dapat segera ditutup tanpa memerlukan evaluasi lebih lanjut",
+          "B": "mengutamakan pemberian kompensasi kepada pelanggan sebagai bentuk tanggung jawab perusahaan atas ketidakpuasan yang terjadi",
+          "C": "menangani keluhan sekaligus memperbaiki penyebab masalah dan membangun kembali keyakinan pelanggan terhadap kualitas jasa perusahaan",
+          "D": "mengutamakan perbaikan prosedur internal perusahaan agar kemungkinan munculnya komplain serupa dapat diminimalkan"
+        },
+        "kunci": "C",
+        "pembahasan": ""
+      },
+      {
+        "id": "q129",
+        "nomor": 129,
+        "pertanyaan": "Perhatikan situasi berikut yang dapat menunjukkan kegagalan pelayanan: 1. Makanan yang disajikan restoran memiliki rasa yang tidak sesuai harapan pelanggan. 2. Pelanggan harus menunggu dalam antrean hotel yang terlalu panjang. 3. AC kamar hotel tidak dapat mendinginkan ruangan dengan baik. 4. Pelayanan diberikan sesuai dengan yang telah dijanjikan perusahaan. 5. Fasilitas hotel berfungsi dengan baik sesuai dengan standar pelayanan. Manakah kombinasi tiga situasi yang merupakan kegagalan pelayanan?",
+        "pilihan": {
+          "A": "1, 2 dan 3",
+          "B": "1, 2 dan 4",
+          "C": "2, 3 dan 5",
+          "D": "3, 4 dan 5"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q130",
+        "nomor": 130,
+        "pertanyaan": "Sebuah hotel mengalami kesalahan sistem sehingga kamar yang telah dipesan seorang pelanggan tidak tersedia saat pelanggan tiba. Pihak hotel kemudian memberikan kamar pengganti dengan kompensasi yang sesuai, menjelaskan prosedur penyelesaian masalah secara transparan, serta memastikan petugas melayani pelanggan dengan sopan dan menghargai keluhannya. Tindakan hotel tersebut paling mencerminkan penerapan ....",
+        "pilihan": {
+          "A": "provide appropriate communication",
+          "B": "treat customer fairly",
+          "C": "service customization",
+          "D": "customer empowerment"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q131",
+        "nomor": 131,
+        "pertanyaan": "Pada konteks bauran promosi, experiential marketing paling tepat dipahami sebagai strategi yang ....",
+        "pilihan": {
+          "A": "menyampaikan informasi produk secara persuasif melalui media massa untuk meningkatkan kesadaran merek",
+          "B": "mendorong konsumen melakukan interaksi sensual dan merasakan daya tarik fisik terhadap produk atau merek",
+          "C": "memberikan potongan harga secara langsung untuk mendorong konsumen melakukan pembelian",
+          "D": "membangun hubungan jangka panjang melalui komunikasi personal antara perusahaan dan konsumen"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q132",
+        "nomor": 132,
+        "pertanyaan": "Menurut Klaus & Maklan (2012), tiga dimensi penting dari customer experience adalah ....",
+        "pilihan": {
+          "A": "pre-purchase experience, purchase experience dan post purchase experience",
+          "B": "brand experience, digital experience dan service experience",
+          "C": "post purchase experience, brand experience dan service experience",
+          "D": "customer experience, customer relationship dan brand experience"
+        },
+        "kunci": "B",
+        "pembahasan": ""
+      },
+      {
+        "id": "q133",
+        "nomor": 133,
+        "pertanyaan": "Menurut model SERVQUAL yang dikemukakan Parasuraman dan Zeithaml, et. al. (2013), lima dimensi kualitas jasa adalah ....",
+        "pilihan": {
+          "A": "Tangibles, Reliability, Responsiveness, Assurance dan Empathy",
+          "B": "Tangibles, Reliability, Communication, Assurance dan Empathy",
+          "C": "Facility, Reliability, Responsiveness, Competence dan Empathy",
+          "D": "Tangibles, Accuracy, Responsiveness, Security dan Empathy"
+        },
+        "kunci": "A",
+        "pembahasan": ""
+      },
+      {
+        "id": "q134",
+        "nomor": 134,
+        "pertanyaan": "Berdasarkan teori Parasuraman (2009), konsumen menilai kualitas jasa melalui lima komponen. Komponen yang menunjukkan kemampuan memberikan pelayanan secara segera/cepat adalah ....",
+        "pilihan": {
+          "A": "reliability",
+          "B": "empathy",
+          "C": "responsiveness",
+          "D": "tangible"
+        },
+        "kunci": "C",
+        "pembahasan": ""
+      },
+      {
+        "id": "q135",
+        "nomor": 135,
+        "pertanyaan": "Berikut merupakan manfaat platform layanan berbasis cloud dalam mendukung operasional perusahaan jasa, kecuali ....",
+        "pilihan": {
+          "A": "meningkatkan fleksibilitas kerja dengan memungkinkan tim di berbagai lokasi tetap terhubung dan berkolaborasi",
+          "B": "mendukung pengawasan sumber daya dan proyek secara real-time untuk membantu perusahaan merespons kondisi operasional",
+          "C": "memusatkan pengelolaan sumber daya pada akses informasi yang dapat digunakan bersama oleh tim untuk mendukung keputusan operasional",
+          "D": "meningkatkan efektivitas pengawasan dengan memungkinkan perusahaan menunda pengambilan keputusan sampai seluruh informasi operasional tersedia secara lengkap"
+        },
+        "kunci": "D",
+        "pembahasan": ""
+      }
+    ]
+  }
+]
