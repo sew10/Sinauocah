@@ -40,7 +40,7 @@
       --shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
     }
 
-    * { box-sizing: border-box; }
+    *, *::before, *::after { box-sizing: border-box; }
 
     body {
       margin: 0;
@@ -80,11 +80,15 @@
       display: flex;
       align-items: center;
       gap: 10px;
+      min-width: 0;
     }
 
     .brand h1 {
       margin: 0;
       font-size: 1.05rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     .brand-badge {
@@ -94,11 +98,13 @@
       font-weight: 700;
       padding: 3px 8px;
       border-radius: 999px;
+      flex-shrink: 0;
     }
 
     .topbar-actions {
       display: flex;
       gap: 8px;
+      flex-shrink: 0;
     }
 
     .main-content {
@@ -449,8 +455,8 @@
   <header class="topbar">
     <div class="container topbar-inner">
       <div class="brand">
-        <span class="brand-badge"> GitHub : sew10</span>
-        <h1>HALLO GUYS, SELAMAT DATANG!</h1>
+        <span id="brandBadge" class="brand-badge">sew10</span>
+        <h1 id="headerTitle">HALLO GUYS, SELAMAT DATANG!</h1>
       </div>
       <div class="topbar-actions">
         <button id="btnHome" class="btn btn-ghost hidden" type="button">Mata Kuliah</button>
@@ -892,7 +898,7 @@
       { "id": "4201-q54", "nomor": 54, "pertanyaan": "Diketahui data umur lima orang karyawan (dalam tahun) sebagai berikut: 20, 28, 25, 32, 35. Jika data itu sampel random dari populasi normal dengan mean μ dan variansi σ², interval kepercayaan (konfidensi) 95% untuk μ adalah ....", "pilihan": { "A": "22,85 ≤ μ ≤ 33,15", "B": "22,612 ≤ μ ≤ 36,278", "C": "22,167 ≤ μ ≤ 37,823", "D": "22,534 ≤ μ ≤ 37,996" }, "kunci": "", "pembahasan": "" },
       { "id": "4201-q55", "nomor": 55, "pertanyaan": "Suatu sampel dengan 100 observasi diperoleh interval konfidensi 95% untuk mean populasinya adalah 106,08 ≤ μ ≤ 113,92. Maka variansi sampel itu adalah ....", "pilihan": { "A": "135", "B": "240", "C": "360", "D": "400" }, "kunci": "D", "pembahasan": "" },
       { "id": "4201-q56", "nomor": 56, "pertanyaan": "Dipunyai data sampel banyak orang laki-laki (n1 = 100; y1 = 65) dan perempuan (n2 = 100; y2 = 80) yang selalu mendengarkan program radio sandiwara daerah. Jika p1 dan p2 proporsi populasi masing-masing, maka interval kepercayaan 95% untuk (p1 - p2) adalah ....", "pilihan": { "A": "-0,272 ≤ p1 - p2 ≤ -0,028", "B": "-0,123 ≤ p1 - p2 ≤ 0,057", "C": "-0,015 ≤ p1 - p2 ≤ 0,175", "D": "0,018 ≤ p1 - p2 ≤ -0,082" }, "kunci": "", "pembahasan": "" },
-      { "id": "4201-q57", "nomor": 57, "pertanyaan": "Dari sampel random yang masing-masing diambil dari populasi normal dengan variansi sama diperoleh fakta: x̄ = 75; n1 = 36; ∑(x - x̄)² = 1.482; ȳ = 60; n2 = 64; ∑(y - ȳ)² = 1.830. Maka Sp² sama dengan ....", "pilihan": { "A": "22,361", "B": "26,336", "C": "33,796", "D": "43,683" }, "kunci": "C", "pembahasan": "" },
+      { "id": "4201-q57", "nomor": 57, "pertanyaan": "Dari sampel random yang masing-masing diambil dari populasi normal dengan variansi sama diperoleh fakta: x̄ = 75; n1 = 36; ∑(x - x̄)² = 1.482; ȳ = 60; n2 = 64; ∑(y - ȳ)² = 1.830. Maka Sp² sama dengan ....", "pilihan": { "A": "22,361", "B": "26,336", "C": "33,796", "D": "43,683" }, "kunci": "C", "pembahasan": "" },
       { "id": "4201-q58", "nomor": 58, "pertanyaan": "Dua orang ahli melakukan pengukuran terhadap diameter bola dari hasil produksi pabrik A, menghasilkan: Ahli I (X̄ = 1,38; s² = 0,00793) dan Ahli II (X̄ = 1,42; s² = 0,00767). Dengan anggapan σ1² = σ2² = σ² dan variansi pooled s_p², estimasi interval konfidensi 95% untuk σ² adalah....", "pilihan": { "A": "0,0041 ≤ σ² ≤ 0,0213", "B": "0,0123 ≤ σ² ≤ 0,0436", "C": "0,0062 ≤ σ² ≤ 0,0329", "D": "0,0092 ≤ σ² ≤ 0,0399" }, "kunci": "", "pembahasan": "" },
       { "id": "4201-q59", "nomor": 59, "pertanyaan": "Statistik yang tujuan utamanya mengevaluasi informasi yang terkandung dalam data dan menafsirkan pengetahuan baru dikenal sebagai statistika ....", "pilihan": { "A": "deskriptif", "B": "generalitas", "C": "inferensia", "D": "verifikasi" }, "kunci": "C", "pembahasan": "" },
       { "id": "4201-q60", "nomor": 60, "pertanyaan": "Tabel data pertambahan berat badan 10 ekor kelinci (ons): Kelinci 1..10 = 5, 7, 4, -2, 0, 6, -1, 3, 1, -5. Maka ∑_{i=1}^{10} |X_i - 5| sama dengan ....", "pilihan": { "A": "27", "B": "38", "C": "42", "D": "48" }, "kunci": "B", "pembahasan": "" },
@@ -921,7 +927,7 @@
       { "id": "4201-q83", "nomor": 83, "pertanyaan": "Diameter bola karet berdistribusi normal dengan mean μ dan σ². Jika 9 kali pengukuran diameter bola ini menghasilkan X̄ = 43,8 cm dan s = 0,6 cm, interval konfidensi 95% untuk μ ialah ....", "pilihan": { "A": "45,40 ≤ μ ≤ 46,20", "B": "44,33 ≤ μ ≤ 46,42", "C": "43,34 ≤ μ ≤ 44,26", "D": "41,43 ≤ μ ≤ 42,17" }, "kunci": "C", "pembahasan": "" },
       { "id": "4201-q84", "nomor": 84, "pertanyaan": "Sampel random roti berukuran 5 diambil dari suatu populasi hamburger, data kandungan lemak hamburger: 32,4; 30,9; 33,2; 31,5 dan 34,4 persen. Untuk membentuk interval kepercayaan 95% untuk σ nilai statistik χ²_{1-α/2} atau χ²_(n-1)s² sama dengan ....", "pilihan": { "A": "11,14", "B": "12,23", "C": "13,12", "D": "15,06" }, "kunci": "A", "pembahasan": "" },
       { "id": "4201-q85", "nomor": 85, "pertanyaan": "Dipunyai data sampel laki-laki (n1 = 100; y1 = 65) dan perempuan (n2 = 100; y2 = 80) pendengar program radio sandiwara daerah. Jika p1 dan p2 proporsi populasi masing-masing, interval kepercayaan 95% untuk (p1 - p2) adalah ....", "pilihan": { "A": "-0,272 ≤ p1 - p2 ≤ -0,028", "B": "-0,123 ≤ p1 - p2 ≤ 0,057", "C": "-0,015 ≤ p1 - p2 ≤ 0,175", "D": "0,018 ≤ p1 - p2 ≤ -0,082" }, "kunci": "", "pembahasan": "" },
-      { "id": "4201-q86", "nomor": 86, "pertanyaan": "Dari sampel random yang masing-masing diambil dari populasi normal dengan variansi sama diperoleh fakta: x̄ = 75; n1 = 36; ∑(x - x̄)² = 1.482; ȳ = 60; n2 = 64; ∑(y - ȳ)² = 1.830. Maka Sp² sama dengan ....", "pilihan": { "A": "22,361", "B": "26,336", "C": "33,796", "D": "43,683" }, "kunci": "C", "pembahasan": "" },
+      { "id": "4201-q86", "nomor": 86, "pertanyaan": "Dari sampel random yang masing-masing diambil dari populasi normal dengan variansi sama diperoleh fakta: x̄ = 75; n1 = 36; ∑(x - x̄)² = 1.482; ȳ = 60; n2 = 64; ∑(y - ȳ)² = 1.830. Maka Sp² sama dengan ....", "pilihan": { "A": "22,361", "B": "26,336", "C": "33,796", "D": "43,683" }, "kunci": "C", "pembahasan": "" },
       { "id": "4201-q87", "nomor": 87, "pertanyaan": "Kelompok 1 dengan 100 orang peserta diberi pelatihan dengan metoda A dan kelompok 2 dengan 120 orang peserta diberi pelatihan dengan metoda B. Dari kelompok 1 yang lulus 35 orang dan kelompok 2 yang lulus 29 orang. Menguji H0 : p1 = p2 versus H1 : p1 ≠ p2, statistik penguji Z sama dengan ....", "pilihan": { "A": "0,91", "B": "1,76", "C": "2,12", "D": "3,43" }, "kunci": "B", "pembahasan": "" }
     ]
   }
@@ -930,6 +936,8 @@
 
   <script>
     const STORAGE_KEY = "bank_soal_ut_multi_isolated_v1";
+    const DEFAULT_HEADER_TITLE = "HALLO GUYS, SELAMAT DATANG!";
+    const DEFAULT_BADGE_TEXT = "sew10";
 
     const state = {
       packages: [],
@@ -946,6 +954,8 @@
       homeView: document.getElementById("homeView"),
       quizView: document.getElementById("quizView"),
       resultView: document.getElementById("resultView"),
+      brandBadge: document.getElementById("brandBadge"),
+      headerTitle: document.getElementById("headerTitle"),
       btnHome: document.getElementById("btnHome"),
       btnTheme: document.getElementById("btnTheme"),
       searchInput: document.getElementById("searchInput"),
@@ -1018,6 +1028,15 @@
       els.quizView.classList.toggle("hidden", viewName !== "quiz");
       els.resultView.classList.toggle("hidden", viewName !== "result");
       els.btnHome.classList.toggle("hidden", viewName === "home");
+
+      if (viewName === "quiz" && state.activePackage) {
+        els.headerTitle.textContent = state.activePackage.judulPaket;
+        els.brandBadge.textContent = state.activePackage.topik || "MATKUL";
+      } else {
+        els.headerTitle.textContent = DEFAULT_HEADER_TITLE;
+        els.brandBadge.textContent = DEFAULT_BADGE_TEXT;
+      }
+
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
