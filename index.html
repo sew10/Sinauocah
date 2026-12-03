@@ -3,41 +3,49 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bank Soal Mandiri UT — EMBS4429, EMBS4430 &amp; MKKI4201</title>
+  <title>GitHub : sew10 | SINAUOCAH! </title>
   <style>
     :root {
-      --bg: #f8fafc;
+      --bg: #eef3fa;
       --surface: #ffffff;
-      --surface-alt: #f1f5f9;
+      --surface-alt: #f4f7fc;
+      --surface-hover: #f8faff;
       --text: #0f172a;
       --muted: #64748b;
-      --border: #e2e8f0;
+      --border: #dce5f2;
       --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --primary-soft: rgba(37, 99, 235, 0.1);
       --success: #16a34a;
       --success-bg: #dcfce7;
       --danger: #dc2626;
       --danger-bg: #fee2e2;
       --warning: #d97706;
       --warning-bg: #fef3c7;
+      --track: #e2e8f0;
       --radius: 14px;
-      --shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+      --shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
     }
 
     body.dark {
-      --bg: #0b1120;
-      --surface: #111827;
-      --surface-alt: #1e293b;
-      --text: #f8fafc;
+      --bg: #070d19;
+      --surface: #0d1628;
+      --surface-alt: #132038;
+      --surface-hover: #152440;
+      --text: #f1f5f9;
       --muted: #94a3b8;
-      --border: #1f2937;
-      --primary: #3b82f6;
+      --border: #1d2d4a;
+      --primary: #2563eb;
+      --primary-hover: #3b82f6;
+      --primary-soft: rgba(59, 130, 246, 0.16);
       --success: #22c55e;
       --success-bg: rgba(34, 197, 94, 0.15);
       --danger: #ef4444;
       --danger-bg: rgba(239, 68, 68, 0.15);
       --warning: #f59e0b;
       --warning-bg: rgba(245, 158, 11, 0.15);
-      --shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+      --track: #1e2d48;
+      --shadow: 0 4px 16px rgba(0, 0, 0, 0.28);
     }
 
     *, *::before, *::after { box-sizing: border-box; }
@@ -47,19 +55,20 @@
       font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.55;
+      line-height: 1.5;
       transition: background-color 0.2s ease, color 0.2s ease;
     }
 
     .container {
       width: 100%;
-      max-width: 820px;
+      max-width: 1040px;
       margin: 0 auto;
-      padding: 0 16px;
+      padding: 0 18px;
     }
 
     .hidden { display: none !important; }
 
+    /* Topbar */
     .topbar {
       position: sticky;
       top: 0;
@@ -72,7 +81,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      min-height: 60px;
+      min-height: 56px;
       gap: 12px;
     }
 
@@ -83,37 +92,413 @@
       min-width: 0;
     }
 
+    .brand-logo {
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      padding: 4px 10px;
+      border-radius: 7px;
+      flex-shrink: 0;
+    }
+
+    .brand-divider {
+      color: var(--border);
+      font-weight: 400;
+      flex-shrink: 0;
+    }
+
     .brand h1 {
       margin: 0;
-      font-size: 1.05rem;
+      font-size: 0.98rem;
+      font-weight: 700;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
     }
 
-    .brand-badge {
-      background: var(--primary);
-      color: #fff;
-      font-size: 0.75rem;
-      font-weight: 700;
-      padding: 3px 8px;
-      border-radius: 999px;
-      flex-shrink: 0;
-    }
-
     .topbar-actions {
       display: flex;
+      align-items: center;
       gap: 8px;
       flex-shrink: 0;
     }
 
+    .icon-badge {
+      width: 32px;
+      height: 32px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--muted);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
     .main-content {
-      padding-top: 20px;
+      padding-top: 18px;
       padding-bottom: 48px;
     }
 
-    .hero-card,
-    .package-card,
+    /* Welcome Banner + Stats */
+    .welcome-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 16px;
+    }
+
+    .welcome-text h2 {
+      margin: 0 0 4px;
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+
+    .welcome-text p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .stats-strip {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      flex-shrink: 0;
+    }
+
+    .stat-pill {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .stat-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--primary-soft);
+      color: var(--primary);
+      flex-shrink: 0;
+    }
+
+    .stat-icon.done {
+      background: var(--success-bg);
+      color: var(--success);
+    }
+
+    .stat-value {
+      font-size: 1.05rem;
+      font-weight: 700;
+      line-height: 1.15;
+    }
+
+    .stat-label {
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+
+    .stat-divider {
+      width: 1px;
+      height: 28px;
+      background: var(--border);
+    }
+
+    /* Filter Toolbar */
+    .toolbar-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .search-wrap {
+      position: relative;
+      flex: 1 1 260px;
+      min-width: 180px;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--muted);
+      pointer-events: none;
+      display: inline-flex;
+    }
+
+    .input,
+    .select {
+      background: var(--surface-alt);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 8px 12px;
+      font-size: 0.86rem;
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+
+    .input {
+      width: 100%;
+      padding-left: 34px;
+    }
+
+    .input:focus,
+    .select:focus {
+      border-color: var(--primary);
+    }
+
+    .select {
+      cursor: pointer;
+    }
+
+    .checkbox-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.85rem;
+      color: var(--text);
+      padding: 0 6px;
+      white-space: nowrap;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .checkbox-label input {
+      accent-color: var(--primary);
+      width: 15px;
+      height: 15px;
+      cursor: pointer;
+    }
+
+    /* Section Heading */
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 12px;
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .section-bar {
+      width: 4px;
+      height: 16px;
+      border-radius: 999px;
+      background: var(--primary);
+    }
+
+    /* Compact Course Rows */
+    .package-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .course-row {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      box-shadow: var(--shadow);
+      padding: 14px 18px;
+      display: grid;
+      grid-template-columns: minmax(210px, 1.45fr) minmax(110px, 0.75fr) minmax(140px, 1.35fr) auto auto;
+      align-items: center;
+      gap: 16px;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .course-row:hover {
+      border-color: rgba(37, 99, 235, 0.45);
+      background: var(--surface-hover);
+    }
+
+    .course-identity {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .course-avatar {
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .course-code {
+      font-size: 0.92rem;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    .course-name {
+      font-size: 0.8rem;
+      color: var(--muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .course-count-main {
+      font-size: 0.86rem;
+      font-weight: 600;
+      line-height: 1.25;
+    }
+
+    .course-count-sub {
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+
+    .course-progress-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .mini-track {
+      flex: 1;
+      height: 6px;
+      background: var(--track);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .mini-fill {
+      height: 100%;
+      background: var(--primary);
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+
+    .progress-pct {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--muted);
+      min-width: 30px;
+      text-align: right;
+    }
+
+    .status-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .status-chip.active {
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .status-chip.idle {
+      background: var(--surface-alt);
+      color: var(--muted);
+      border: 1px solid var(--border);
+    }
+
+    .status-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+
+    /* Buttons */
+    .btn {
+      border: none;
+      border-radius: 9px;
+      padding: 8px 14px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      white-space: nowrap;
+      transition: background-color 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn:hover { opacity: 0.94; }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+    .btn-sm { padding: 6px 11px; font-size: 0.8rem; }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+    }
+
+    .btn-secondary {
+      background: var(--surface-alt);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-ghost {
+      background: var(--surface-alt);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-danger-outline {
+      background: transparent;
+      color: var(--danger);
+      border: 1px solid var(--danger);
+    }
+
+    .btn-warning-outline {
+      background: transparent;
+      color: var(--warning);
+      border: 1px solid var(--warning);
+    }
+
+    .btn-warning-outline.active {
+      background: var(--warning-bg);
+    }
+
+    /* Quiz & Result Views */
+    .quiz-shell,
+    .result-shell {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
     .quiz-header-card,
     .question-card,
     .result-summary-card,
@@ -124,93 +509,6 @@
       border-radius: var(--radius);
       box-shadow: var(--shadow);
     }
-
-    .hero-card {
-      padding: 20px;
-      margin-bottom: 18px;
-    }
-
-    .hero-card h2 {
-      margin: 0 0 6px;
-      font-size: 1.3rem;
-    }
-
-    .hero-card p {
-      margin: 0 0 16px;
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-
-    .controls-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      align-items: center;
-    }
-
-    .input,
-    .select {
-      background: var(--surface-alt);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 10px 12px;
-      font-size: 0.92rem;
-    }
-
-    .input { flex: 1 1 210px; }
-
-    .checkbox-label {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.9rem;
-      cursor: pointer;
-    }
-
-    .package-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 14px;
-    }
-
-    .package-card {
-      padding: 17px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 10px;
-    }
-
-    .package-card h3 {
-      margin: 0 0 6px;
-      font-size: 1.12rem;
-    }
-
-    .package-meta {
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-
-    .btn {
-      border: none;
-      border-radius: 10px;
-      padding: 11px 16px;
-      font-size: 0.92rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: opacity 0.15s ease;
-    }
-
-    .btn:hover { opacity: 0.93; }
-    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
-    .btn-sm { padding: 7px 12px; font-size: 0.84rem; }
-    .btn-primary { background: var(--primary); color: #fff; }
-    .btn-secondary { background: var(--surface-alt); color: var(--text); border: 1px solid var(--border); }
-    .btn-ghost { background: transparent; color: var(--text); border: 1px solid var(--border); }
-    .btn-danger-outline { background: transparent; color: var(--danger); border: 1px solid var(--danger); }
-    .btn-warning-outline { background: transparent; color: var(--warning); border: 1px solid var(--warning); }
-    .btn-warning-outline.active { background: var(--warning-bg); }
 
     .quiz-header-card {
       padding: 16px;
@@ -223,20 +521,22 @@
       align-items: center;
       margin-bottom: 10px;
       font-weight: 600;
+      font-size: 0.92rem;
     }
 
     .badge {
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       padding: 3px 10px;
       border-radius: 999px;
-      background: var(--surface-alt);
-      color: var(--muted);
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-weight: 600;
     }
 
     .progress-track {
       width: 100%;
       height: 7px;
-      background: var(--surface-alt);
+      background: var(--track);
       border-radius: 999px;
       overflow: hidden;
       margin-bottom: 12px;
@@ -262,7 +562,7 @@
 
     .question-text {
       margin: 0 0 18px;
-      font-size: 1.05rem;
+      font-size: 1.02rem;
       font-weight: 500;
     }
 
@@ -278,28 +578,28 @@
       display: flex;
       align-items: flex-start;
       gap: 12px;
-      padding: 13px 15px;
-      border-radius: 12px;
+      padding: 12px 15px;
+      border-radius: 11px;
       border: 1.5px solid var(--border);
       background: var(--surface);
       color: var(--text);
-      font-size: 0.95rem;
+      font-size: 0.93rem;
       cursor: pointer;
     }
 
     .option-btn:hover { border-color: var(--primary); }
-    .option-key { font-weight: 700; min-width: 24px; }
-    .option-btn.selected { border-color: var(--primary); background: rgba(37, 99, 235, 0.1); }
+    .option-key { font-weight: 700; min-width: 22px; }
+    .option-btn.selected { border-color: var(--primary); background: var(--primary-soft); }
     .option-btn.correct { border-color: var(--success); background: var(--success-bg); }
     .option-btn.wrong { border-color: var(--danger); background: var(--danger-bg); }
 
     .feedback-box {
       margin-top: 16px;
-      padding: 13px 15px;
+      padding: 12px 14px;
       border-radius: 10px;
       background: var(--surface-alt);
       border-left: 4px solid var(--primary);
-      font-size: 0.92rem;
+      font-size: 0.9rem;
     }
 
     .bottom-nav {
@@ -314,16 +614,23 @@
       margin-bottom: 20px;
     }
 
+    .result-label {
+      margin: 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
     .score-big {
-      font-size: 2.8rem;
+      font-size: 2.6rem;
       font-weight: 800;
       color: var(--primary);
-      line-height: 1.1;
+      line-height: 1.15;
     }
 
     .score-detail {
       color: var(--muted);
       margin: 6px 0 18px;
+      font-size: 0.9rem;
     }
 
     .stats-row {
@@ -341,7 +648,7 @@
 
     .stat-box strong {
       display: block;
-      font-size: 1.25rem;
+      font-size: 1.2rem;
     }
 
     .stat-correct strong { color: var(--success); }
@@ -364,7 +671,7 @@
 
     .review-status {
       display: inline-block;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 700;
       padding: 2px 9px;
       border-radius: 999px;
@@ -375,6 +682,7 @@
     .review-status.salah { background: var(--danger-bg); color: var(--danger); }
     .review-status.kosong { background: var(--surface-alt); color: var(--muted); }
 
+    /* Modal */
     .modal {
       position: fixed;
       inset: 0;
@@ -388,7 +696,7 @@
     .modal-backdrop {
       position: fixed;
       inset: 0;
-      background: rgba(0, 0, 0, 0.5);
+      background: rgba(0, 0, 0, 0.52);
     }
 
     .modal-card {
@@ -408,20 +716,20 @@
       margin-bottom: 12px;
     }
 
-    .modal-header h3 { margin: 0; }
+    .modal-header h3 { margin: 0; font-size: 1rem; }
 
     .legend-row {
       display: flex;
       gap: 14px;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       color: var(--muted);
       margin-bottom: 12px;
     }
 
     .dot {
       display: inline-block;
-      width: 10px;
-      height: 10px;
+      width: 9px;
+      height: 9px;
       border-radius: 50%;
       margin-right: 4px;
     }
@@ -437,112 +745,232 @@
     }
 
     .num-btn {
-      padding: 9px 0;
+      padding: 8px 0;
       border-radius: 8px;
       border: 1px solid var(--border);
       background: var(--surface-alt);
       color: var(--text);
       font-weight: 600;
+      font-size: 0.85rem;
       cursor: pointer;
     }
 
     .num-btn.answered { background: var(--primary); color: #fff; border-color: var(--primary); }
     .num-btn.flagged { background: var(--warning-bg); border-color: var(--warning); color: var(--warning); }
     .num-btn.current { outline: 2px solid var(--text); }
+
+    @media (max-width: 860px) {
+      .welcome-card {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .stats-strip {
+        width: 100%;
+        justify-content: space-between;
+        gap: 12px;
+      }
+
+      .toolbar-card {
+        flex-wrap: wrap;
+      }
+
+      .course-row {
+        grid-template-columns: 1fr auto;
+        gap: 12px;
+      }
+
+      .course-identity {
+        grid-column: 1 / -1;
+      }
+
+      .course-count {
+        grid-column: 1 / -1;
+        display: flex;
+        align-items: baseline;
+        gap: 8px;
+      }
+
+      .course-progress-wrap {
+        grid-column: 1 / -1;
+      }
+    }
   </style>
 </head>
 <body>
   <header class="topbar">
     <div class="container topbar-inner">
       <div class="brand">
-        <span id="brandBadge" class="brand-badge">sew10</span>
-        <h1 id="headerTitle">HALLO GUYS, SELAMAT DATANG!</h1>
+        <span id="brandBadge" class="brand-logo">GitHub : sew10</span>
+        <span class="brand-divider">|</span>
+        <h1 id="headerTitle">SINAUOCAH!</h1>
       </div>
       <div class="topbar-actions">
-        <button id="btnHome" class="btn btn-ghost hidden" type="button">Mata Kuliah</button>
-        <button id="btnTheme" class="btn btn-ghost" type="button" aria-label="Ganti Tema">Mode Gelap</button>
+        <button id="btnHome" class="btn btn-ghost btn-sm hidden" type="button">Mata Kuliah</button>
+        <button id="btnTheme" class="btn btn-ghost btn-sm" type="button" aria-label="Ganti Tema">
+          <span id="themeIcon" aria-hidden="true">🌙</span>
+          <span id="themeLabel">Mode Gelap</span>
+        </button>
+        <span class="icon-badge" title="Akun Belajar Mandiri">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </span>
       </div>
     </div>
   </header>
 
   <main class="container main-content">
     <section id="homeView" class="view">
-      <div class="hero-card">
-        <h2>Daftar Pembelajaran</h2>
-        <p>Pilih mata kuliah untuk langsung memulai latihan seluruh soal dalam satu sesi penuh.</p>
-        <div class="controls-row">
-          <input id="searchInput" type="search" class="input" placeholder="Cari mata kuliah atau kata kunci soal..." />
-          <select id="modeSelect" class="select">
-            <option value="latihan">Mode Latihan (Langsung Cek)</option>
-            <option value="simulasi">Mode Simulasi (Skor di Akhir)</option>
-          </select>
-          <label class="checkbox-label">
-            <input id="shuffleToggle" type="checkbox" />
-            <span>Acak urutan soal</span>
-          </label>
+      <div class="welcome-card">
+        <div class="welcome-text">
+          <h2>Selamat belajar 👋</h2>
+          <p>Yuk lanjutkan latihanmu hari ini.</p>
+        </div>
+
+        <div class="stats-strip">
+          <div class="stat-pill">
+            <span class="stat-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10L12 5 2 10l10 5 10-5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+            </span>
+            <div>
+              <div id="statTotalMatkul" class="stat-value">0</div>
+              <div class="stat-label">Mata Kuliah</div>
+            </div>
+          </div>
+
+          <div class="stat-divider"></div>
+
+          <div class="stat-pill">
+            <span class="stat-icon" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="8" y1="13" x2="16" y2="13"></line>
+                <line x1="8" y1="17" x2="13" y2="17"></line>
+              </svg>
+            </span>
+            <div>
+              <div id="statTotalSoal" class="stat-value">0</div>
+              <div class="stat-label">Total Soal</div>
+            </div>
+          </div>
+
+          <div class="stat-divider"></div>
+
+          <div class="stat-pill">
+            <span class="stat-icon done" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </span>
+            <div>
+              <div id="statSoalSelesai" class="stat-value">0</div>
+              <div class="stat-label">Soal Selesai</div>
+            </div>
+          </div>
         </div>
       </div>
 
-      <div id="packageList" class="package-grid"></div>
+      <div class="toolbar-card">
+        <div class="search-wrap">
+          <span class="search-icon" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+          </span>
+          <input id="searchInput" type="search" class="input" placeholder="Cari mata kuliah atau kata kunci soal..." />
+        </div>
+
+        <select id="courseFilter" class="select" aria-label="Filter Mata Kuliah">
+          <option value="all">Semua Mata Kuliah</option>
+        </select>
+
+        <select id="modeSelect" class="select" aria-label="Mode Belajar">
+          <option value="latihan">▶ Mode Latihan</option>
+          <option value="simulasi">⏱ Mode Simulasi</option>
+        </select>
+
+        <label class="checkbox-label">
+          <input id="shuffleToggle" type="checkbox" />
+          <span>Acak urutan soal</span>
+        </label>
+      </div>
+
+      <h3 class="section-title">
+        <span class="section-bar"></span>
+        <span>Daftar Pembelajaran</span>
+      </h3>
+
+      <div id="packageList" class="package-list"></div>
     </section>
 
     <section id="quizView" class="view hidden">
-      <div class="quiz-header-card">
-        <div class="quiz-meta">
-          <span id="progressText" class="progress-text">Soal 1 / 1</span>
-          <span id="modeBadge" class="badge">Mode Latihan</span>
+      <div class="quiz-shell">
+        <div class="quiz-header-card">
+          <div class="quiz-meta">
+            <span id="progressText" class="progress-text">Soal 1 / 1</span>
+            <span id="modeBadge" class="badge">Mode Latihan</span>
+          </div>
+          <div class="progress-track">
+            <div id="progressBar" class="progress-fill"></div>
+          </div>
+          <div class="quiz-subbar">
+            <button id="btnOpenNav" class="btn btn-secondary btn-sm" type="button">Daftar Nomor</button>
+            <button id="btnFinishTop" class="btn btn-danger-outline btn-sm" type="button">Selesai &amp; Nilai</button>
+          </div>
         </div>
-        <div class="progress-track">
-          <div id="progressBar" class="progress-fill"></div>
-        </div>
-        <div class="quiz-subbar">
-          <button id="btnOpenNav" class="btn btn-secondary btn-sm" type="button">Daftar Nomor</button>
-          <button id="btnFinishTop" class="btn btn-danger-outline btn-sm" type="button">Selesai &amp; Nilai</button>
-        </div>
+
+        <article class="question-card">
+          <p id="questionText" class="question-text"></p>
+          <div id="optionsList" class="options-list"></div>
+          <div id="instantFeedback" class="feedback-box hidden"></div>
+        </article>
+
+        <nav class="bottom-nav">
+          <button id="btnPrev" class="btn btn-secondary" type="button">Sebelumnya</button>
+          <button id="btnFlag" class="btn btn-warning-outline" type="button">Ragu-ragu</button>
+          <button id="btnNext" class="btn btn-primary" type="button">Berikutnya</button>
+        </nav>
       </div>
-
-      <article class="question-card">
-        <p id="questionText" class="question-text"></p>
-        <div id="optionsList" class="options-list"></div>
-        <div id="instantFeedback" class="feedback-box hidden"></div>
-      </article>
-
-      <nav class="bottom-nav">
-        <button id="btnPrev" class="btn btn-secondary" type="button">Sebelumnya</button>
-        <button id="btnFlag" class="btn btn-warning-outline" type="button">Ragu-ragu</button>
-        <button id="btnNext" class="btn btn-primary" type="button">Berikutnya</button>
-      </nav>
     </section>
 
     <section id="resultView" class="view hidden">
-      <div class="result-summary-card">
-        <p class="result-label">Skor Akhir Kamu</p>
-        <div id="scoreValue" class="score-big">0</div>
-        <p id="scoreDetail" class="score-detail">0 dari 0 soal benar</p>
+      <div class="result-shell">
+        <div class="result-summary-card">
+          <p class="result-label">Skor Akhir Kamu</p>
+          <div id="scoreValue" class="score-big">0</div>
+          <p id="scoreDetail" class="score-detail">0 dari 0 soal benar</p>
 
-        <div class="stats-row">
-          <div class="stat-box stat-correct">
-            <strong id="statCorrect">0</strong>
-            <span>Benar</span>
+          <div class="stats-row">
+            <div class="stat-box stat-correct">
+              <strong id="statCorrect">0</strong>
+              <span>Benar</span>
+            </div>
+            <div class="stat-box stat-wrong">
+              <strong id="statWrong">0</strong>
+              <span>Salah</span>
+            </div>
+            <div class="stat-box stat-empty">
+              <strong id="statEmpty">0</strong>
+              <span>Kosong</span>
+            </div>
           </div>
-          <div class="stat-box stat-wrong">
-            <strong id="statWrong">0</strong>
-            <span>Salah</span>
-          </div>
-          <div class="stat-box stat-empty">
-            <strong id="statEmpty">0</strong>
-            <span>Kosong</span>
+
+          <div class="result-actions">
+            <button id="btnRetryWrong" class="btn btn-primary" type="button">Ulangi Soal yang Salah</button>
+            <button id="btnRetryAll" class="btn btn-secondary" type="button">Ulangi Semua</button>
+            <button id="btnBackHome" class="btn btn-ghost" type="button">Kembali ke Beranda</button>
           </div>
         </div>
 
-        <div class="result-actions">
-          <button id="btnRetryWrong" class="btn btn-primary" type="button">Ulangi Soal yang Salah</button>
-          <button id="btnRetryAll" class="btn btn-secondary" type="button">Ulangi Semua</button>
-          <button id="btnBackHome" class="btn btn-ghost" type="button">Kembali ke Beranda</button>
-        </div>
+        <div id="reviewList" class="review-list"></div>
       </div>
-
-      <div id="reviewList" class="review-list"></div>
     </section>
   </main>
 
@@ -566,6 +994,8 @@
 [
   {
     "id": "embs4429-pemasaran-jasa",
+    "kode": "EMBS4429",
+    "namaMatkul": "Pemasaran Jasa",
     "judulPaket": "EMBS4429 — Pemasaran Jasa",
     "topik": "Pemasaran Jasa",
     "soal": [
@@ -708,6 +1138,8 @@
   },
   {
     "id": "embs4430-manajemen-strategik",
+    "kode": "EMBS4430",
+    "namaMatkul": "Manajemen Strategik",
     "judulPaket": "EMBS4430 — Manajemen Strategik",
     "topik": "Manajemen Strategik",
     "soal": [
@@ -839,6 +1271,8 @@
   },
   {
     "id": "mkki4201-pengantar-statistik",
+    "kode": "MKKI4201",
+    "namaMatkul": "Pengantar Statistik",
     "judulPaket": "MKKI4201 — Pengantar Statistik",
     "topik": "Pengantar Statistik",
     "soal": [
@@ -935,9 +1369,9 @@
   </script>
 
   <script>
-    const STORAGE_KEY = "bank_soal_ut_multi_isolated_v1";
-    const DEFAULT_HEADER_TITLE = "HALLO GUYS, SELAMAT DATANG!";
-    const DEFAULT_BADGE_TEXT = "sew10";
+    const STORAGE_KEY = "SINAUOCAH_v2";
+    const DEFAULT_HEADER_TITLE = "SINAUOCAH!";
+    const DEFAULT_BADGE_TEXT = "GitHub : sew10";
 
     const state = {
       packages: [],
@@ -958,7 +1392,13 @@
       headerTitle: document.getElementById("headerTitle"),
       btnHome: document.getElementById("btnHome"),
       btnTheme: document.getElementById("btnTheme"),
+      themeIcon: document.getElementById("themeIcon"),
+      themeLabel: document.getElementById("themeLabel"),
+      statTotalMatkul: document.getElementById("statTotalMatkul"),
+      statTotalSoal: document.getElementById("statTotalSoal"),
+      statSoalSelesai: document.getElementById("statSoalSelesai"),
       searchInput: document.getElementById("searchInput"),
+      courseFilter: document.getElementById("courseFilter"),
       modeSelect: document.getElementById("modeSelect"),
       shuffleToggle: document.getElementById("shuffleToggle"),
       packageList: document.getElementById("packageList"),
@@ -988,18 +1428,30 @@
       numberGrid: document.getElementById("numberGrid")
     };
 
+    const COURSE_ICONS = {
+      "embs4429-pemasaran-jasa": `<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>`,
+      "embs4430-manajemen-strategik": `<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>`,
+      "mkki4201-pengantar-statistik": `<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>`
+    };
+
+    function syncThemeUI() {
+      const isDark = document.body.classList.contains("dark");
+      els.themeIcon.textContent = isDark ? "☀️" : "🌙";
+      els.themeLabel.textContent = isDark ? "Mode Terang" : "Mode Gelap";
+    }
+
     function loadSaved() {
       try {
-        const raw = localStorage.getItem(STORAGE_KEY);
+        const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem("SINAUOCAH_multi_isolated_v1");
         if (raw) {
           const parsed = JSON.parse(raw);
           state.history = parsed.history || {};
           if (parsed.darkMode) {
             document.body.classList.add("dark");
-            els.btnTheme.textContent = "Mode Terang";
           }
         }
       } catch (_) {}
+      syncThemeUI();
     }
 
     function saveData() {
@@ -1031,7 +1483,7 @@
 
       if (viewName === "quiz" && state.activePackage) {
         els.headerTitle.textContent = state.activePackage.judulPaket;
-        els.brandBadge.textContent = state.activePackage.topik || "MATKUL";
+        els.brandBadge.textContent = state.activePackage.kode || "MATKUL";
       } else {
         els.headerTitle.textContent = DEFAULT_HEADER_TITLE;
         els.brandBadge.textContent = DEFAULT_BADGE_TEXT;
@@ -1040,34 +1492,103 @@
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
+    function populateCourseFilter() {
+      const current = els.courseFilter.value;
+      els.courseFilter.innerHTML = `<option value="all">Semua Mata Kuliah</option>`;
+      state.packages.forEach((pkg) => {
+        const opt = document.createElement("option");
+        opt.value = pkg.id;
+        opt.textContent = pkg.judulPaket;
+        els.courseFilter.appendChild(opt);
+      });
+      if ([...els.courseFilter.options].some((o) => o.value === current)) {
+        els.courseFilter.value = current;
+      }
+    }
+
+    function updateHeroStats() {
+      const totalMatkul = state.packages.length;
+      const totalSoal = state.packages.reduce((sum, pkg) => sum + pkg.soal.length, 0);
+      const completedSoal = state.packages.reduce((sum, pkg) => {
+        const last = state.history[pkg.id];
+        if (!last) return sum;
+        const attempted = (last.correct || 0) + (last.wrong || 0);
+        return sum + Math.min(attempted, pkg.soal.length);
+      }, 0);
+
+      els.statTotalMatkul.textContent = totalMatkul;
+      els.statTotalSoal.textContent = totalSoal;
+      els.statSoalSelesai.textContent = completedSoal;
+    }
+
     function renderPackages() {
+      updateHeroStats();
+
       const keyword = els.searchInput.value.trim().toLowerCase();
+      const selectedCourse = els.courseFilter.value;
+
       const filtered = state.packages.filter((pkg) => {
+        const matchCourse = selectedCourse === "all" || pkg.id === selectedCourse;
         const matchTitle = pkg.judulPaket.toLowerCase().includes(keyword);
         const matchQuestion = pkg.soal.some(
           (q) =>
             q.pertanyaan.toLowerCase().includes(keyword) ||
             Object.values(q.pilihan).some((opt) => opt.toLowerCase().includes(keyword))
         );
-        return !keyword || matchTitle || matchQuestion;
+        return matchCourse && (!keyword || matchTitle || matchQuestion);
       });
 
       if (filtered.length === 0) {
-        els.packageList.innerHTML = `<div class="package-card"><p class="package-meta">Tidak ada mata kuliah atau soal yang cocok.</p></div>`;
+        els.packageList.innerHTML = `<div class="course-row"><div class="course-count-sub">Tidak ada mata kuliah atau soal yang cocok.</div></div>`;
         return;
       }
 
       els.packageList.innerHTML = filtered
         .map((pkg) => {
+          const total = pkg.soal.length;
           const last = state.history[pkg.id];
-          const historyText = last ? `Skor terakhir: ${last.score}% (${last.correct}/${last.total})` : "Belum dikerjakan";
+          const attempted = last ? Math.min((last.correct || 0) + (last.wrong || 0), total) : 0;
+          const isStarted = Boolean(last);
+          const pct = total > 0 ? Math.round((attempted / total) * 100) : 0;
+
+          const subText = isStarted
+            ? `${attempted} dikerjakan • Skor ${last.score}%`
+            : `Belum dikerjakan`;
+
+          const statusHtml = isStarted
+            ? `<span class="status-chip active"><span class="status-dot"></span>Sedang Belajar</span>`
+            : `<span class="status-chip idle"><span class="status-dot"></span>Belum Mulai</span>`;
+
+          const btnText = isStarted ? "Lanjut Belajar →" : "Mulai Belajar →";
+          const iconSvg = COURSE_ICONS[pkg.id] || COURSE_ICONS["embs4429-pemasaran-jasa"];
+          const kode = pkg.kode || pkg.judulPaket.split("—")[0].trim();
+          const namaMatkul = pkg.namaMatkul || pkg.topik || pkg.judulPaket;
+
           return `
-            <div class="package-card">
-              <div>
-                <h3>${pkg.judulPaket}</h3>
-                <div class="package-meta">${pkg.soal.length} Soal • ${historyText}</div>
+            <div class="course-row">
+              <div class="course-identity">
+                <span class="course-avatar" aria-hidden="true">${iconSvg}</span>
+                <div style="min-width:0;">
+                  <div class="course-code">${kode}</div>
+                  <div class="course-name">${namaMatkul}</div>
+                </div>
               </div>
-              <button class="btn btn-primary" type="button" data-pkg-id="${pkg.id}">Mulai Belajar</button>
+
+              <div class="course-count">
+                <div class="course-count-main">${total} Soal</div>
+                <div class="course-count-sub">${subText}</div>
+              </div>
+
+              <div class="course-progress-wrap">
+                <div class="mini-track">
+                  <div class="mini-fill" style="width: ${pct}%;"></div>
+                </div>
+                <span class="progress-pct">${pct}%</span>
+              </div>
+
+              <div>${statusHtml}</div>
+
+              <button class="btn btn-primary" type="button" data-pkg-id="${pkg.id}">${btnText}</button>
             </div>
           `;
         })
@@ -1193,7 +1714,7 @@
             <div class="review-item">
               <span class="review-status ${statusClass}">${statusLabel}</span>
               <div><strong>${i + 1}. ${q.pertanyaan}</strong></div>
-              <div class="package-meta" style="margin-top:8px;">
+              <div class="course-count-sub" style="margin-top:8px;">
                 Jawaban kamu: <strong>${userAns || "-"}</strong> | Kunci: <strong>${q.kunci || "Belum diisi"}</strong>
               </div>
               ${q.pembahasan ? `<div style="margin-top:8px;font-size:0.9rem;">${q.pembahasan}</div>` : ""}
@@ -1206,7 +1727,7 @@
       const score = total > 0 ? Math.round((correct / total) * 100) : 0;
 
       if (state.activePackage && state.questions.length === state.activePackage.soal.length) {
-        state.history[state.activePackage.id] = { score, correct, total };
+        state.history[state.activePackage.id] = { score, correct, wrong, total };
         saveData();
       }
 
@@ -1257,11 +1778,11 @@
 
       const embeddedRaw = document.getElementById("embedded-soal-data")?.textContent || "[]";
       state.packages = JSON.parse(embeddedRaw);
+      populateCourseFilter();
 
       els.btnTheme.addEventListener("click", () => {
         document.body.classList.toggle("dark");
-        const isDark = document.body.classList.contains("dark");
-        els.btnTheme.textContent = isDark ? "Mode Terang" : "Mode Gelap";
+        syncThemeUI();
         saveData();
       });
 
@@ -1280,6 +1801,7 @@
       });
 
       els.searchInput.addEventListener("input", renderPackages);
+      els.courseFilter.addEventListener("change", renderPackages);
 
       els.btnPrev.addEventListener("click", () => {
         if (state.currentIndex > 0) {
