@@ -695,9 +695,9 @@
     }
 
     .num-btn.answered {
-      background: var(--primary);
+      background: var(--danger);
       color: #ffffff;
-      border-color: var(--primary);
+      border-color: var(--danger);
     }
 
     .num-btn.correct-ans {
@@ -910,6 +910,18 @@
         grid-column: 1 / -1;
       }
     }
+      
+    .num-btn.wrong-ans {
+      background: var(--danger);
+      color: #ffffff;
+      border-color: var(--danger);
+    }
+    .swatch-wrong {
+      background: var(--danger);
+    } 
+}
+    
+    }
   </style>
 </head>
 <body>
@@ -926,7 +938,7 @@
           <span id="themeIcon" aria-hidden="true">☀️</span>
           <span id="themeLabel">Mode Terang</span>
         </button>
-        <span class="icon-badge" title="Akun Belajar Mandiri">
+        <span class="icon-github" title="Sew10">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
             <circle cx="12" cy="7" r="4"></circle>
@@ -1082,6 +1094,10 @@
               <span class="legend-swatch swatch-correct"></span>
               <span>Benar</span>
             </div>
+            <div class="legend-item">
+              <span class="legend-swatch swatch-wrong"></span>
+              <span>Salah</span>
+            </div>
           </div>
         </aside>
       </div>
@@ -1145,6 +1161,10 @@
         <div class="legend-item">
           <span class="legend-swatch swatch-correct"></span>
           <span>Benar</span>
+        </div>
+        <div class="legend-item">
+          <span class="legend-swatch swatch-wrong"></span>
+          <span>Salah</span>
         </div>
       </div>
     </div>
@@ -1787,10 +1807,12 @@
       const isCurrent = idx === state.currentIndex;
       const hasKey = Boolean(q.kunci && q.kunci.trim());
       const isCorrectInPractice = state.mode === "latihan" && ans && hasKey && ans === q.kunci;
-
+      const isWrongInPractice = state.mode === "latihan" && ans && hasKey && ans !== q.kunci;
+      
       let cls = "num-btn";
       if (isFlagged) cls += " flagged";
       else if (isCorrectInPractice) cls += " correct-ans";
+      else if (isWrongInPractice) cls += " wrong-ans";
       else if (ans) cls += " answered";
 
       if (isCurrent) cls += " current";
